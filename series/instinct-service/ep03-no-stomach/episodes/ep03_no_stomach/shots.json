@@ -1,0 +1,124 @@
+{
+ "_doc": "[start, camera preset (series/set_forest_bar.json + episodes/ep03_no_stomach/props.json), options]. Same grammar as EP01/EP02. Dish swaps happen exactly on the cuts into TASTE2, TASTE3 and END3.",
+ "shots": [
+  [
+   0.0,
+   "OPEN3",
+   {
+    "push": 0.05
+   }
+  ],
+  [
+   "L02.start-0.35",
+   "PAT_MS",
+   {
+    "push": 0.03
+   }
+  ],
+  [
+   "L03.start-0.3",
+   "BEAR_CU",
+   {
+    "push": 0.04
+   }
+  ],
+  [
+   "L04.start-0.3",
+   "PAT_CU",
+   {
+    "push": 0.03
+   }
+  ],
+  [
+   9.7,
+   "BIO",
+   {
+    "push": 0.03
+   }
+  ],
+  [
+   "L06.start-0.3",
+   "BEAR_CU",
+   {
+    "push": 0.03
+   }
+  ],
+  [
+   "L07.start-0.25",
+   "BIO",
+   {
+    "push": 0.02
+   }
+  ],
+  [
+   17.4,
+   "SCREEN",
+   {
+    "push": 0.05
+   }
+  ],
+  [
+   "L08.start-0.45",
+   "PAT_CU",
+   {
+    "push": 0.03
+   }
+  ],
+  [
+   23.0,
+   "SCREEN",
+   {
+    "push": 0.05
+   }
+  ],
+  [
+   24.6,
+   "OPEN3",
+   {
+    "push": 0.03
+   }
+  ],
+  [
+   "L10.start-0.3",
+   "PAT_MS",
+   {
+    "push": 0.03
+   }
+  ],
+  [
+   30.8,
+   "TASTE",
+   {
+    "push": 0.04
+   }
+  ],
+  [
+   35.75,
+   "TASTE2",
+   {
+    "push": 0.04
+   }
+  ],
+  [
+   40.85,
+   "TASTE3",
+   {
+    "push": 0.05
+   }
+  ],
+  [
+   47.4,
+   "SCREEN",
+   {
+    "push": 0.04
+   }
+  ],
+  [
+   49.6,
+   "END3",
+   {
+    "push": 0.04
+   }
+  ]
+ ]
+}

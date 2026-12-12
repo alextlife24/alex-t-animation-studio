@@ -1,0 +1,283 @@
+{
+ "episode": 3,
+ "title": {
+  "en": "The Taster With No Stomach",
+  "zh": "沒有胃的試吃員"
+ },
+ "duration_s": 57.5,
+ "trait": {
+  "subject": "platypus",
+  "facts": [
+   "Platypuses have no true stomach: the oesophagus leads almost directly into the intestine, and the genes for gastric digestion were lost (Ordoñez et al. 2008, Genome Research 18:496-507, doi:10.1101/gr.6834908; Australian Museum, https://australian.museum/learn/animals/mammals/platypus/)."
+  ],
+  "rules": [
+   "No stomach does not mean no fullness or no limit: the manager's logic is wrong and Patrick says so.",
+   "Patrick tastes a spoonful per dish; his belly never changes size.",
+   "The diagram is a viewer-facing 2D line drawing: no organs are shown in the scene.",
+   "Only two speaking characters; the manager is text on the register screen only.",
+   "No other trivia this episode (no electroreception, no spur, no fluorescence)."
+  ]
+ },
+ "beats": [
+  {
+   "id": "B1",
+   "t": [
+    0,
+    9.7
+   ],
+   "name": "Taste it first"
+  },
+  {
+   "id": "B2",
+   "t": [
+    9.7,
+    17.4
+   ],
+   "name": "Biology"
+  },
+  {
+   "id": "B3",
+   "t": [
+    17.4,
+    23.0
+   ],
+   "name": "Management logic"
+  },
+  {
+   "id": "B4",
+   "t": [
+    23.0,
+    31.2
+   ],
+   "name": "Promotion"
+  },
+  {
+   "id": "B5",
+   "t": [
+    31.2,
+    47.5
+   ],
+   "name": "Tasting"
+  },
+  {
+   "id": "B6",
+   "t": [
+    47.5,
+    57.5
+   ],
+   "name": "Limits"
+  }
+ ],
+ "lines": [
+  {
+   "id": "L01",
+   "beat": "B1",
+   "who": "bear",
+   "at": 0.8,
+   "en": "Taste it first.",
+   "zh": "你先試吃。"
+  },
+  {
+   "id": "L02",
+   "beat": "B1",
+   "who": "patrick",
+   "at": 2.75,
+   "en": "Me?",
+   "zh": "我？"
+  },
+  {
+   "id": "L03",
+   "beat": "B1",
+   "who": "bear",
+   "at": 4.0,
+   "en": "The chef says this dish requires courage.",
+   "zh": "主廚說，這道菜需要勇氣。"
+  },
+  {
+   "id": "L04",
+   "beat": "B1",
+   "who": "patrick",
+   "at": 7.15,
+   "en": "Then I am the wrong choice.",
+   "zh": "那你選錯人了。"
+  },
+  {
+   "id": "L05",
+   "beat": "B2",
+   "who": "patrick",
+   "at": 10.0,
+   "en": "Sir. I do not have a proper stomach.",
+   "zh": "先生，我沒有真正的胃。",
+   "sentence_pause": 0.45
+  },
+  {
+   "id": "L06",
+   "beat": "B2",
+   "who": "bear",
+   "at": 13.95,
+   "en": "And?",
+   "zh": "然後呢？"
+  },
+  {
+   "id": "L07",
+   "beat": "B2",
+   "who": "patrick",
+   "at": 14.85,
+   "en": "I am not built for tasting.",
+   "zh": "我天生不適合試吃。"
+  },
+  {
+   "id": "L08",
+   "beat": "B3",
+   "who": "patrick",
+   "at": 20.45,
+   "en": "That is not how it works.",
+   "zh": "事情不是這樣運作的。"
+  },
+  {
+   "id": "L09",
+   "beat": "B4",
+   "who": "bear",
+   "at": 25.55,
+   "en": "Congratulations on the promotion.",
+   "zh": "恭喜升職。"
+  },
+  {
+   "id": "L10",
+   "beat": "B4",
+   "who": "patrick",
+   "at": 28.7,
+   "en": "I am just the bartender.",
+   "zh": "我只是調酒師。"
+  },
+  {
+   "id": "L11",
+   "beat": "B5",
+   "who": "patrick",
+   "at": 33.0,
+   "en": "Dish one. Acceptable.",
+   "zh": "第一道。可以接受。",
+   "sentence_pause": 0.4
+  },
+  {
+   "id": "L12",
+   "beat": "B5",
+   "who": "patrick",
+   "at": 37.7,
+   "en": "Dish two. Still acceptable.",
+   "zh": "第二道。還能接受。",
+   "sentence_pause": 0.4
+  },
+  {
+   "id": "L13",
+   "beat": "B5",
+   "who": "patrick",
+   "at": 43.6,
+   "en": "Dish three. I regret everything.",
+   "zh": "第三道。我後悔一切。",
+   "sentence_pause": 0.5
+  },
+  {
+   "id": "L14",
+   "beat": "B6",
+   "who": "patrick",
+   "at": 51.2,
+   "en": "I have no stomach. But I do have limits.",
+   "zh": "我沒有胃。但我有極限。",
+   "sentence_pause": 0.5
+  }
+ ],
+ "screens": [
+  {
+   "id": "idle",
+   "kind": "idle",
+   "en": "BAR · SEAT 2\nORDER OPEN",
+   "item": "1 ×  Chef's soup",
+   "zh": ""
+  },
+  {
+   "id": "full",
+   "kind": "message",
+   "en": "NO STOMACH?\nTHEN YOU CANNOT GET FULL.",
+   "zh": "沒有胃？那你就不會飽。"
+  },
+  {
+   "id": "taster",
+   "kind": "message",
+   "en": "EFFECTIVE TODAY:\nYOU ARE OUR FULL-TIME TASTER.",
+   "zh": "即日起：你是我們的專職試吃員。"
+  },
+  {
+   "id": "menu",
+   "kind": "message",
+   "en": "EXCELLENT WORK.\nTOMORROW, YOU TASTE THE NEW MENU.",
+   "zh": "做得很好。明天試吃新菜單。"
+  }
+ ],
+ "cards": [
+  {
+   "id": "C1",
+   "t": [
+    53.0,
+    56.2
+   ],
+   "en": "Platypuses have no true stomach: the gullet leads straight to the intestine.",
+   "zh": "鴨嘴獸沒有真正的胃：食道直接通往腸道。"
+  }
+ ],
+ "overlays": [
+  {
+   "id": "gut",
+   "kind": "gut_diagram",
+   "t": [
+    10.6,
+    17.2
+   ],
+   "box": [
+    590,
+    330,
+    450,
+    860
+   ],
+   "zh": "食物直接進入腸道"
+  }
+ ],
+ "end_title": {
+  "t": [
+   56.3,
+   57.5
+  ]
+ },
+ "clock": "22:14",
+ "verify": {
+  "keymoments": [
+   1.2,
+   3.0,
+   5.5,
+   8.0,
+   11.5,
+   14.1,
+   16.0,
+   19.0,
+   21.5,
+   23.8,
+   25.0,
+   26.8,
+   29.5,
+   31.9,
+   32.5,
+   34.5,
+   36.8,
+   38.5,
+   41.8,
+   42.6,
+   44.0,
+   46.0,
+   48.0,
+   50.2,
+   52.5,
+   55.0,
+   57.2
+  ]
+ }
+}
