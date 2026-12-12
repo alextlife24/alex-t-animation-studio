@@ -185,26 +185,26 @@ def gut_diagram(ov, cfg, out):
         return font(path, size * k)
 
     d.text(((x0 + 40) * k, (y0 + 30) * k), "FIELD NOTE · 生物筆記", font=F_(F["ui_cjk_file"], 26), fill=gold)
-    cx = x0 + w * 0.36
+    cx = x0 + w * 0.47
     # bill (top) - a rounded platypus bill outline, seen from the front-ish
     by = y0 + 120
     d.rounded_rectangle(((cx - 70) * k, by * k, (cx + 70) * k, (by + 58) * k), 26 * k, outline=ink, width=5 * k)
-    d.text(((cx + 96) * k, (by + 6) * k), "嘴", font=F_(F["ui_cjk_file"], 40), fill=ink)
+    d.text(((cx + 90) * k, (by + 6) * k), "嘴", font=F_(F["ui_cjk_file"], 40), fill=ink)
     # oesophagus: a tube straight down
     t0, t1 = by + 58, y0 + h * 0.47
     for xo in (-14, 14):
         d.line(((cx + xo) * k, t0 * k, (cx + xo) * k, t1 * k), fill=ink, width=5 * k)
-    d.text(((cx + 96) * k, (t0 + 40) * k), "食道", font=F_(F["ui_cjk_file"], 40), fill=ink)
-    d.text(((cx + 96) * k, (t0 + 92) * k), "oesophagus", font=F_(F["ui_latin_regular_file"], 28), fill=dim)
+    d.text(((cx + 40) * k, (t0 + 40) * k), "食道", font=F_(F["ui_cjk_file"], 40), fill=ink)
+    d.text(((cx + 40) * k, (t0 + 92) * k), "oesophagus", font=F_(F["ui_latin_regular_file"], 28), fill=dim)
     # where a stomach would be: dashed empty outline + a small red cross
-    gx, gy, gr = cx - 92, t1 - 40, 66
+    gx, gy, gr = cx - 108, t1 - 40, 60
     import math as _m
     for a in range(0, 360, 20):
         a0, a1 = _m.radians(a), _m.radians(a + 11)
         d.arc(((gx - gr) * k, (gy - gr * 0.75) * k, (gx + gr) * k, (gy + gr * 0.75) * k), a, a + 11, fill=dim, width=4 * k)
     d.line(((gx - 20) * k, (gy - 20) * k, (gx + 20) * k, (gy + 20) * k), fill=red, width=6 * k)
     d.line(((gx - 20) * k, (gy + 20) * k, (gx + 20) * k, (gy - 20) * k), fill=red, width=6 * k)
-    d.text(((gx - 70) * k, (gy + gr * 0.75 + 12) * k), "胃？", font=F_(F["ui_cjk_file"], 40), fill=dim)
+    d.text(((gx - 34) * k, (gy + gr * 0.75 + 10) * k), "胃？", font=F_(F["ui_cjk_file"], 40), fill=dim)
     # intestine: the tube continues straight into a few loops
     ix, iy = cx, t1
     pts = [(ix, iy)]
@@ -215,8 +215,8 @@ def gut_diagram(ov, cfg, out):
     for (xa, ya), (xb, yb) in zip(pts, pts[1:]):
         d.line((xa * k, ya * k, xb * k, yb * k), fill=(18, 23, 31, 255), width=12 * k, joint="curve")
     d.line(((cx - 14) * k, t1 * k, (cx + 14) * k, t1 * k), fill=(18, 23, 31, 255), width=6 * k)
-    d.text(((cx + 150) * k, (t1 + 120) * k), "腸", font=F_(F["ui_cjk_file"], 40), fill=ink)
-    d.text(((cx + 150) * k, (t1 + 172) * k), "intestine", font=F_(F["ui_latin_regular_file"], 28), fill=dim)
+    d.text(((cx + 140) * k, (t1 + 120) * k), "腸", font=F_(F["ui_cjk_file"], 40), fill=ink)
+    d.text(((cx + 100) * k, (t1 + 172) * k), "intestine", font=F_(F["ui_latin_regular_file"], 28), fill=dim)
     d.text(((x0 + 40) * k, (y0 + h - 70) * k), ov["zh"], font=F_(F["ui_cjk_file"], 36), fill=ink)
     im = im.resize((Wf, Hf), Image.LANCZOS)
     p = out / f"ov_{ov['id']}.png"
