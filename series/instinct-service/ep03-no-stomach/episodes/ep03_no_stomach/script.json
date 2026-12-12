@@ -75,7 +75,8 @@
    "who": "bear",
    "at": 0.8,
    "en": "Taste it first.",
-   "zh": "你先試吃。"
+   "zh": "你先試吃。",
+   "pitch_adjust": -0.6
   },
   {
    "id": "L02",
@@ -99,7 +100,8 @@
    "who": "patrick",
    "at": 7.15,
    "en": "Then I am the wrong choice.",
-   "zh": "那你選錯人了。"
+   "zh": "那你選錯人了。",
+   "pitch_adjust": 1.2
   },
   {
    "id": "L05",

@@ -31,6 +31,18 @@ def trim(y, sr, thr_db=-45, pad=0.04):
     return y[a:b]
 
 
+def shift_pitch(y, semitones, stem):
+    raw, shifted = stem.with_name(stem.name + "_raw.wav"), stem.with_name(stem.name + "_shift.wav")
+    sf.write(raw, y, SR)
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(raw), "-af",
+                    f"rubberband=pitch={2 ** (semitones / 12):.5f}:formant=preserved:transients=smooth",
+                    str(shifted)], check=True)
+    y, _ = sf.read(shifted, dtype="float32")
+    raw.unlink()
+    shifted.unlink()
+    return y
+
+
 def main(ep):
     from kokoro_onnx import Kokoro
     script = load(episode_dir(ep) / "script.json")
@@ -42,7 +54,8 @@ def main(ep):
     k = None
     for ln in script["lines"]:
         v = chars[ln["who"]]["voice"]
-        key = hashlib.sha1(json.dumps([ln["en"], ln.get("sentence_pause"), v], sort_keys=True).encode()).hexdigest()[:12]
+        kparts = [ln["en"], ln.get("sentence_pause"), v] + ([ln["pitch_adjust"]] if ln.get("pitch_adjust") else [])
+        key = hashlib.sha1(json.dumps(kparts, sort_keys=True).encode()).hexdigest()[:12]
         wav = out / f"{ln['id']}.wav"
         if manifest.get(ln["id"], {}).get("key") == key and wav.exists():
             continue
@@ -68,6 +81,9 @@ def main(ep):
             y, _ = sf.read(shifted, dtype="float32")
             raw.unlink()
             shifted.unlink()
+        if ln.get("pitch_adjust"):
+            # optional per-line nudge (semitones, duration kept) so a line stays in its character's pitch band
+            y = shift_pitch(y, ln["pitch_adjust"], out / f"{ln['id']}_adj")
         y = trim(y, SR)
         y = y / (np.max(np.abs(y)) + 1e-9) * 0.89
         sf.write(wav, y, SR, subtype="PCM_24")
