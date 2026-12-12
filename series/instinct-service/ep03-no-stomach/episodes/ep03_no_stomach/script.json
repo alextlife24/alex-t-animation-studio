@@ -8,7 +8,7 @@
  "trait": {
   "subject": "platypus",
   "facts": [
-   "Platypuses have no true stomach: the oesophagus leads almost directly into the intestine, and the genes for gastric digestion were lost (Ordoñez et al. 2008, Genome Research 18:496-507, doi:10.1101/gr.6834908; Australian Museum, https://australian.museum/learn/animals/mammals/platypus/)."
+   "Platypuses have no true stomach: the oesophagus leads almost directly into the intestine, and the genes for gastric digestion were lost (Ordoñez et al. 2008, Loss of genes implicated in gastric function during platypus evolution, Genome Biology 9:R81, doi:10.1186/gb-2008-9-5-r81; Australian Museum, https://australian.museum/learn/animals/mammals/platypus/)."
   ],
   "rules": [
    "No stomach does not mean no fullness or no limit: the manager's logic is wrong and Patrick says so.",
