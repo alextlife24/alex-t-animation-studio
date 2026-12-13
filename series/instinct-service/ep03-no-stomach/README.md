@@ -1,6 +1,6 @@
 # 本能服務｜Instinct Service — EP.03《沒有胃，還要試吃？｜The Taster With No Stomach》
 
-▶ **成片：** 尚未上傳 GitHub Release（`ep03_no_stomach.mp4`，35.5 MB）。
+▶ **成片下載：[Release instinct-service-ep03-v1.0.0](https://github.com/alextlife24/alex-t-animation-studio/releases/tag/instinct-service-ep03-v1.0.0)**（`ep03_no_stomach.mp4`，35.5 MB）
 
 57.5 秒直式（1080×1920、30 fps、1725 幀）低多邊形 3D 黑色幽默短片，H.264 + AAC，英文 AI 配音，燒錄繁體中文字幕。角色、聲線、材質、燈光、字幕樣式與鏡頭語言都延續前兩集。
 
