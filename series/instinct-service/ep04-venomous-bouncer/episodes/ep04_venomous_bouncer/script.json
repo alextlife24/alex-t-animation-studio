@@ -1,0 +1,390 @@
+{
+ "episode": 4,
+ "title": {
+  "en": "The Venomous Bouncer",
+  "zh": "腳踝有毒，錄取了"
+ },
+ "duration_s": 42.0,
+ "trait": {
+  "subject": "platypus",
+  "facts": [
+   "Male platypuses have a spur on the inside of each hind ankle, connected to a venom gland; venom output peaks in the breeding season and is mainly used in competition between males. To people it causes severe pain but is generally not fatal (Australian Platypus Conservancy, Platypus venom and spurs, https://platypus.asn.au/platypus-venom-and-spurs/)."
+  ],
+  "rules": [
+   "The spur is never used: nobody is stung, threatened or touched by it. The joke is that fear alone works.",
+   "The spur is shown as a viewer-facing 2D line diagram; on the model it is a tiny keratin spur at each hind ankle.",
+   "The only slapstick is the oversized sunglasses that keep sliding down Patrick's bill.",
+   "Only two speaking characters; the manager is text on the host-stand tablet only (no voice, no face)."
+  ]
+ },
+ "beats": [
+  {
+   "id": "B1",
+   "t": [
+    0,
+    4.1
+   ],
+   "name": "Cold open: party at the door"
+  },
+  {
+   "id": "B2",
+   "t": [
+    4.1,
+    7.4
+   ],
+   "name": "The manager notices"
+  },
+  {
+   "id": "B3",
+   "t": [
+    7.4,
+    14.1
+   ],
+   "name": "Biology"
+  },
+  {
+   "id": "B4",
+   "t": [
+    14.1,
+    19.4
+   ],
+   "name": "Promotion"
+  },
+  {
+   "id": "B5",
+   "t": [
+    19.4,
+    26.95
+   ],
+   "name": "Door montage"
+  },
+  {
+   "id": "B6",
+   "t": [
+    26.95,
+    34.3
+   ],
+   "name": "Reversal"
+  },
+  {
+   "id": "B7",
+   "t": [
+    34.3,
+    42.0
+   ],
+   "name": "Ending"
+  }
+ ],
+ "lines": [
+  {
+   "id": "L01",
+   "beat": "B1",
+   "who": "bear",
+   "at": 0.25,
+   "en": "Someone cut the line.",
+   "zh": "有人插隊。"
+  },
+  {
+   "id": "L02",
+   "beat": "B1",
+   "who": "patrick",
+   "at": 2.15,
+   "en": "I just work here.",
+   "zh": "我只是員工。"
+  },
+  {
+   "id": "L03",
+   "beat": "B2",
+   "who": "patrick",
+   "at": 5.8,
+   "en": "What about them?",
+   "zh": "腳踝怎麼了？"
+  },
+  {
+   "id": "L04",
+   "beat": "B3",
+   "who": "patrick",
+   "at": 7.55,
+   "en": "Male platypuses have venomous spurs.",
+   "zh": "雄性鴨嘴獸的腳踝有毒刺。"
+  },
+  {
+   "id": "L05",
+   "beat": "B3",
+   "who": "patrick",
+   "at": 10.92,
+   "en": "On our ankles.",
+   "zh": "就在腳踝上。"
+  },
+  {
+   "id": "L06",
+   "beat": "B3",
+   "who": "bear",
+   "at": 12.67,
+   "en": "How festive.",
+   "zh": "真應景。"
+  },
+  {
+   "id": "L07",
+   "beat": "B4",
+   "who": "patrick",
+   "at": 16.18,
+   "en": "I am a waiter.",
+   "zh": "我是服務生。"
+  },
+  {
+   "id": "L08",
+   "beat": "B5",
+   "who": "patrick",
+   "at": 19.6,
+   "en": "Please wait here.",
+   "zh": "請在這裡等。"
+  },
+  {
+   "id": "L09",
+   "beat": "B5",
+   "who": "patrick",
+   "at": 21.5,
+   "en": "Easy.",
+   "zh": "別緊張。"
+  },
+  {
+   "id": "L10",
+   "beat": "B5",
+   "who": "patrick",
+   "at": 22.7,
+   "en": "No pushing.",
+   "zh": "不要推擠。"
+  },
+  {
+   "id": "L11",
+   "beat": "B5",
+   "who": "patrick",
+   "at": 24.32,
+   "en": "Line up.",
+   "zh": "排好隊。"
+  },
+  {
+   "id": "L12",
+   "beat": "B5",
+   "who": "patrick",
+   "at": 25.65,
+   "en": "Thank you.",
+   "zh": "謝謝合作。"
+  },
+  {
+   "id": "L13",
+   "beat": "B6",
+   "who": "bear",
+   "at": 27.0,
+   "en": "Such a polite line.",
+   "zh": "隊伍好有禮貌。"
+  },
+  {
+   "id": "L14",
+   "beat": "B6",
+   "who": "bear",
+   "at": 28.84,
+   "en": "Excellent security.",
+   "zh": "保全做得很好。"
+  },
+  {
+   "id": "L15",
+   "beat": "B6",
+   "who": "patrick",
+   "at": 30.84,
+   "en": "I did nothing.",
+   "zh": "我什麼都沒做。"
+  },
+  {
+   "id": "L16",
+   "beat": "B7",
+   "who": "patrick",
+   "at": 34.45,
+   "en": "I came to serve dinner.",
+   "zh": "我來端菜的。"
+  },
+  {
+   "id": "L17",
+   "beat": "B7",
+   "who": "patrick",
+   "at": 36.67,
+   "en": "Now I guard the door.",
+   "zh": "現在我在守門。"
+  }
+ ],
+ "manager": [
+  {
+   "id": "M1",
+   "t": [
+    4.15,
+    5.55
+   ],
+   "zh": "經理：派崔克。你的腳踝。"
+  },
+  {
+   "id": "M2",
+   "t": [
+    14.2,
+    15.9
+   ],
+   "zh": "經理：完美。今晚你負責保全。"
+  },
+  {
+   "id": "M3",
+   "t": [
+    17.98,
+    19.3
+   ],
+   "zh": "經理：現在兩個都是。"
+  },
+  {
+   "id": "M4",
+   "t": [
+    32.45,
+    34.15
+   ],
+   "zh": "經理：正是如此。\\N恐懼很有效率。"
+  }
+ ],
+ "screens": [
+  {
+   "id": "idle",
+   "kind": "idle",
+   "en": "HOLIDAY PARTY\nWAITLIST: 9 PARTIES",
+   "item": "Door security: NONE",
+   "zh": ""
+  },
+  {
+   "id": "ankles",
+   "kind": "message",
+   "en": "PATRICK.\nYOUR ANKLES.",
+   "zh": "派崔克。你的腳踝。"
+  },
+  {
+   "id": "security",
+   "kind": "message",
+   "en": "PERFECT.\nYOU ARE SECURITY TONIGHT.",
+   "zh": "完美。今晚你負責保全。"
+  },
+  {
+   "id": "both",
+   "kind": "message",
+   "en": "NOW YOU ARE BOTH.",
+   "zh": "現在兩個都是。"
+  },
+  {
+   "id": "fear",
+   "kind": "message",
+   "en": "EXACTLY.\nFEAR IS EFFICIENT.",
+   "zh": "正是如此。恐懼很有效率。"
+  }
+ ],
+ "cards": [],
+ "hook": {
+  "t": [
+   0.0,
+   2.6
+  ],
+  "y": 130,
+  "en": [
+   "VENOMOUS ANKLES.",
+   "NOW HIRING."
+  ],
+  "zh": "腳踝有毒，錄取了"
+ },
+ "overlays": [
+  {
+   "id": "spur",
+   "kind": "spur_diagram",
+   "t": [
+    7.3,
+    12.45
+   ],
+   "box": [
+    548,
+    430,
+    500,
+    640
+   ],
+   "title": "雄性鴨嘴獸的後腳踝",
+   "l1": "每隻後腳踝各一根毒刺",
+   "l2": "連接毒腺；繁殖季毒液最多",
+   "l3": "對人：劇痛，但通常不致命"
+  }
+ ],
+ "end_title": {
+  "t": [
+   38.9,
+   42.0
+  ],
+  "y": 330
+ },
+ "end_lines": [
+  {
+   "text": "INSTINCT SERVICE  EP.04",
+   "font": "ui_latin_file",
+   "size": 58,
+   "color": [
+    201,
+    164,
+    90
+   ],
+   "stroke": 3
+  },
+  {
+   "text": "THE VENOMOUS BOUNCER",
+   "font": "ui_latin_file",
+   "size": 92,
+   "color": [
+    246,
+    240,
+    228
+   ],
+   "stroke": 4,
+   "gap": 10
+  },
+  {
+   "text": "雄性鴨嘴獸的後腳踝有毒刺",
+   "font": "ui_cjk_file",
+   "size": 66,
+   "color": [
+    255,
+    255,
+    255
+   ],
+   "stroke": 4
+  }
+ ],
+ "party": true,
+ "clock": "21:58",
+ "verify": {
+  "keymoments": [
+   0.0,
+   0.5,
+   1.5,
+   3.0,
+   4.8,
+   6.6,
+   8.5,
+   11.5,
+   13.3,
+   15.0,
+   17.0,
+   18.6,
+   20.5,
+   21.7,
+   23.5,
+   24.4,
+   26.0,
+   28.75,
+   30.0,
+   31.5,
+   33.3,
+   35.2,
+   38.0,
+   40.0,
+   41.8
+  ]
+ }
+}
