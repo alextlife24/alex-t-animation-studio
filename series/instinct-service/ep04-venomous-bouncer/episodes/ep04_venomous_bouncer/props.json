@@ -1,0 +1,484 @@
+{
+ "_doc": "EP04 additions layered over series/set_forest_bar.json by src/blender/main.py. The entrance is cut into the front wall right of the window; the door swings outward into the snow. The host stand carries the register tablet (the manager's only voice). Patrick's kit rides on him: tray (right paw), PLEASE WAIT paddle (left paw, from the montage), sunglasses (head frame, with a keyed slide), name badge (body).",
+ "extras": {
+  "entrance": {
+   "wall_y": -3.6,
+   "door": [
+    1.95,
+    2.85,
+    2.3
+   ],
+   "skip_tables": [
+    1
+   ],
+   "tree": [
+    1.1,
+    -3.2
+   ],
+   "host_stand": [
+    0.75,
+    -2.45,
+    -15
+   ],
+   "key_pos": [
+    1.9,
+    -1.6,
+    3.05
+   ],
+   "key_rot": [
+    -22,
+    0,
+    0
+   ],
+   "key_energy": 190
+  },
+  "guests": [
+   {
+    "id": "g1",
+    "kind": "rabbit",
+    "outfit": "#7a1f2a",
+    "hat": "santa",
+    "scale": 0.95,
+    "pos": [
+     1.75,
+     -2.95,
+     0.3705
+    ],
+    "yaw": 10,
+    "drink": "#d9c26a"
+   },
+   {
+    "id": "g2",
+    "kind": "fox",
+    "outfit": "#1f4f3a",
+    "hat": "cone",
+    "scale": 1.05,
+    "pos": [
+     3.05,
+     -2.95,
+     0.40950000000000003
+    ],
+    "yaw": 40,
+    "scarf": "#e8e2d6"
+   },
+   {
+    "id": "g3",
+    "kind": "raccoon",
+    "outfit": "#3a3f5c",
+    "hat": "santa",
+    "scale": 1.0,
+    "pos": [
+     2.2,
+     -3.25,
+     0.39
+    ],
+    "yaw": 0,
+    "drink": "#7a1020"
+   },
+   {
+    "id": "g4",
+    "kind": "deer",
+    "outfit": "#c9a45a",
+    "hat": null,
+    "scale": 1.12,
+    "pos": [
+     2.75,
+     -3.2,
+     0.4368000000000001
+    ],
+    "yaw": 20,
+    "drink": "#e0c46c"
+   },
+   {
+    "id": "g5",
+    "kind": "hedgehog",
+    "outfit": "#5a2a4a",
+    "hat": "cone",
+    "scale": 0.85,
+    "pos": [
+     1.65,
+     -3.45,
+     0.3315
+    ],
+    "yaw": 0,
+    "hat_color": "#c0392b"
+   },
+   {
+    "id": "g6",
+    "kind": "rabbit",
+    "outfit": "#2d4a73",
+    "hat": "cone",
+    "scale": 1.0,
+    "pos": [
+     2.45,
+     -3.75,
+     0.39
+    ],
+    "yaw": 0,
+    "hat_color": "#3da35d",
+    "scarf": "#b3202a"
+   },
+   {
+    "id": "g7",
+    "kind": "fox",
+    "outfit": "#6b2d5c",
+    "hat": "santa",
+    "scale": 0.95,
+    "pos": [
+     2.3,
+     -4.15,
+     0.3705
+    ],
+    "yaw": 0
+   },
+   {
+    "id": "g8",
+    "kind": "raccoon",
+    "outfit": "#2f6b3a",
+    "hat": null,
+    "scale": 1.1,
+    "pos": [
+     1.95,
+     -2.75,
+     0.42900000000000005
+    ],
+    "yaw": 30,
+    "drink": "#d9c26a"
+   }
+  ],
+  "patrick_look": {
+   "spurs": true
+  },
+  "attach": {
+   "serve_tray": {
+    "parent": "patrick.L",
+    "pos": [
+     0.0,
+     0.03,
+     0.022
+    ],
+    "rot": [
+     0,
+     0,
+     0
+    ]
+   },
+   "sign": {
+    "parent": "patrick.R",
+    "pos": [
+     0.0,
+     0.02,
+     -0.06
+    ],
+    "rot": [
+     0,
+     0,
+     0
+    ]
+   },
+   "shades": {
+    "parent": "patrick.head",
+    "pos": [
+     0,
+     0,
+     0
+    ],
+    "rot": [
+     0,
+     0,
+     0
+    ]
+   },
+   "badge": {
+    "parent": "patrick.body",
+    "pos": [
+     -0.1,
+     0.198,
+     0.36
+    ],
+    "rot": [
+     -10,
+     0,
+     -14
+    ]
+   },
+   "badge_security": {
+    "parent": "patrick.body",
+    "pos": [
+     -0.1,
+     0.198,
+     0.35
+    ],
+    "rot": [
+     -10,
+     0,
+     -14
+    ]
+   }
+  }
+ },
+ "props": {
+  "register": {
+   "pos": [
+    0.75,
+    -2.45,
+    1.08
+   ],
+   "yaw": -15
+  }
+ },
+ "grips": {
+  "serve_tray": {
+   "pos": [
+    0.0,
+    -0.03,
+    -0.022
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ]
+  },
+  "sign": {
+   "pos": [
+    0.0,
+    -0.02,
+    0.06
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "cameras": {
+  "OPEN4": {
+   "pos": [
+    1.45,
+    0.3,
+    2.1
+   ],
+   "look": [
+    2.05,
+    -2.55,
+    1.4
+   ],
+   "lens": 20,
+   "focus": [
+    1.9,
+    -2.2,
+    1.0
+   ],
+   "fstop": 5.6
+  },
+  "PAT_MS4": {
+   "pos": [
+    2.3,
+    -1.15,
+    1.25
+   ],
+   "look": [
+    1.45,
+    -2.1,
+    1.05
+   ],
+   "lens": 30,
+   "focus": "patrick_head",
+   "fstop": 3.2
+  },
+  "TAB": {
+   "pos": [
+    0.9,
+    -1.85,
+    1.5
+   ],
+   "look": [
+    0.75,
+    -2.45,
+    1.27
+   ],
+   "lens": 40,
+   "focus": "register_screen",
+   "fstop": 2.8
+  },
+  "ANKLE": {
+   "pos": [
+    1.91,
+    -1.03,
+    0.3
+   ],
+   "look": [
+    1.2,
+    -1.93,
+    0.55
+   ],
+   "lens": 20,
+   "focus": [
+    1.5,
+    -2.05,
+    0.4
+   ],
+   "fstop": 4.0
+  },
+  "PAT_LOW": {
+   "pos": [
+    0.95,
+    -1.05,
+    0.78
+   ],
+   "look": [
+    1.38,
+    -2.1,
+    0.88
+   ],
+   "lens": 24,
+   "focus": "patrick_head",
+   "fstop": 3.2
+  },
+  "BEAR_CU4": {
+   "pos": [
+    1.75,
+    -1.6,
+    1.72
+   ],
+   "look": [
+    2.55,
+    -2.45,
+    2.0
+   ],
+   "lens": 34,
+   "focus": "bear_head",
+   "fstop": 2.8
+  },
+  "PAT_CU4": {
+   "pos": [
+    1.3,
+    -1.1,
+    1.12
+   ],
+   "look": [
+    1.5,
+    -2.05,
+    1.0
+   ],
+   "lens": 32,
+   "focus": "patrick_head",
+   "fstop": 2.8
+  },
+  "MONT1": {
+   "pos": [
+    1.25,
+    -0.95,
+    1.05
+   ],
+   "look": [
+    1.62,
+    -2.1,
+    0.88
+   ],
+   "lens": 26,
+   "focus": "patrick_head",
+   "fstop": 3.5
+  },
+  "MONT2": {
+   "pos": [
+    0.7,
+    -1.1,
+    1.35
+   ],
+   "look": [
+    2.2,
+    -3.0,
+    0.75
+   ],
+   "lens": 22,
+   "focus": [
+    1.9,
+    -2.6,
+    0.8
+   ],
+   "fstop": 5.6
+  },
+  "MONT3": {
+   "pos": [
+    1.6,
+    -1.0,
+    0.85
+   ],
+   "look": [
+    1.5,
+    -2.05,
+    1.0
+   ],
+   "lens": 24,
+   "focus": "patrick_head",
+   "fstop": 2.8
+  },
+  "REV": {
+   "pos": [
+    0.75,
+    -0.55,
+    1.65
+   ],
+   "look": [
+    1.95,
+    -1.95,
+    1.25
+   ],
+   "lens": 22,
+   "focus": [
+    1.9,
+    -1.9,
+    1.3
+   ],
+   "fstop": 5.0
+  },
+  "TAG": {
+   "pos": [
+    1.45,
+    -0.85,
+    1.0
+   ],
+   "look": [
+    1.48,
+    -2.05,
+    0.88
+   ],
+   "lens": 24,
+   "focus": "patrick_head",
+   "fstop": 3.2
+  },
+  "END4": {
+   "pos": [
+    1.75,
+    -0.35,
+    1.25
+   ],
+   "look": [
+    1.62,
+    -2.6,
+    1.0
+   ],
+   "lens": 26,
+   "focus": "patrick_head",
+   "fstop": 4.5
+  },
+  "END5": {
+   "pos": [
+    1.85,
+    -0.1,
+    1.55
+   ],
+   "look": [
+    1.7,
+    -2.7,
+    1.05
+   ],
+   "lens": 24,
+   "focus": "patrick_head",
+   "fstop": 5.0
+  }
+ }
+}
