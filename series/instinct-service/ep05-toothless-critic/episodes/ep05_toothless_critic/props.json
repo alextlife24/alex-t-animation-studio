@@ -1,0 +1,569 @@
+{
+ "_doc": "EP05 additions layered over series/set_forest_bar.json by src/blender/main.py. Same bar as EP01-EP03 (register back on the bar); EP04's holiday decor and Patrick's SECURITY badge stay. New: slate tasting plate with cooked shrimp and two worm-shaped bites (each its own prop, riding on the plate), a hand coffee grinder (animated crank, grounds falling into the catch cup), loose beans, Mr. Bear's notebook and pen.",
+ "extras": {
+  "entrance": {
+   "wall_y": -3.6,
+   "door": [
+    1.95,
+    2.85,
+    2.3
+   ],
+   "skip_tables": [
+    1
+   ],
+   "tree": [
+    1.1,
+    -3.2
+   ],
+   "host_stand": [
+    0.75,
+    -2.45,
+    -15
+   ],
+   "key_pos": [
+    1.9,
+    -1.6,
+    3.05
+   ],
+   "key_rot": [
+    -22,
+    0,
+    0
+   ],
+   "key_energy": 120
+  },
+  "guests": [
+   {
+    "id": "g1",
+    "kind": "rabbit",
+    "outfit": "#7a1f2a",
+    "hat": "santa",
+    "scale": 0.95,
+    "pos": [
+     1.35,
+     -2.75,
+     0.3705
+    ],
+    "yaw": 25,
+    "drink": "#d9c26a"
+   },
+   {
+    "id": "g2",
+    "kind": "fox",
+    "outfit": "#1f4f3a",
+    "hat": "cone",
+    "scale": 1.05,
+    "pos": [
+     1.85,
+     -2.9,
+     0.40950000000000003
+    ],
+    "yaw": -20,
+    "scarf": "#e8e2d6"
+   },
+   {
+    "id": "g3",
+    "kind": "deer",
+    "outfit": "#c9a45a",
+    "hat": null,
+    "scale": 1.12,
+    "pos": [
+     0.6,
+     -2.95,
+     0.4368000000000001
+    ],
+    "yaw": 10,
+    "drink": "#e0c46c"
+   }
+  ],
+  "critic": {
+   "shrimp": 3,
+   "worms": 2
+  },
+  "attach": {
+   "badge_security": {
+    "parent": "patrick.body",
+    "pos": [
+     -0.1,
+     0.198,
+     0.35
+    ],
+    "rot": [
+     -10,
+     0,
+     -14
+    ]
+   },
+   "shrimp0": {
+    "parent": "prop:taste_plate",
+    "pos": [
+     -0.08,
+     0.025,
+     0.013
+    ],
+    "rot": [
+     0,
+     0,
+     20
+    ]
+   },
+   "shrimp1": {
+    "parent": "prop:taste_plate",
+    "pos": [
+     0.0,
+     -0.03,
+     0.013
+    ],
+    "rot": [
+     0,
+     0,
+     -150
+    ]
+   },
+   "shrimp2": {
+    "parent": "prop:taste_plate",
+    "pos": [
+     0.08,
+     0.03,
+     0.013
+    ],
+    "rot": [
+     0,
+     0,
+     40
+    ]
+   },
+   "worm0": {
+    "parent": "prop:taste_plate",
+    "pos": [
+     -0.04,
+     -0.04,
+     0.013
+    ],
+    "rot": [
+     0,
+     0,
+     10
+    ]
+   },
+   "worm1": {
+    "parent": "prop:taste_plate",
+    "pos": [
+     0.05,
+     -0.01,
+     0.013
+    ],
+    "rot": [
+     0,
+     0,
+     -30
+    ]
+   }
+  }
+ },
+ "props": {
+  "glass": {
+   "pos": [
+    -1.3,
+    0.12,
+    1.08
+   ],
+   "yaw": 0
+  },
+  "uvlamp": {
+   "pos": [
+    -1.62,
+    0.16,
+    1.08
+   ],
+   "yaw": -40
+  },
+  "sign": {
+   "pos": [
+    0.0,
+    0.0,
+    -5.0
+   ],
+   "yaw": 0
+  },
+  "shades": {
+   "pos": [
+    0.0,
+    0.0,
+    -5.0
+   ],
+   "yaw": 0
+  },
+  "serve_tray": {
+   "pos": [
+    0.0,
+    0.0,
+    -5.0
+   ],
+   "yaw": 0
+  },
+  "badge": {
+   "pos": [
+    0.0,
+    0.0,
+    -5.0
+   ],
+   "yaw": 0
+  },
+  "taste_plate": {
+   "pos": [
+    0.42,
+    -0.12,
+    1.095
+   ],
+   "yaw": 0
+  },
+  "grinder": {
+   "pos": [
+    -0.64,
+    0.23,
+    1.08
+   ],
+   "yaw": 0
+  },
+  "beans": {
+   "pos": [
+    -0.5,
+    0.1,
+    1.08
+   ],
+   "yaw": 20
+  },
+  "notebook": {
+   "pos": [
+    0.05,
+    -0.22,
+    1.08
+   ],
+   "yaw": 12
+  },
+  "pen": {
+   "pos": [
+    0.44,
+    -0.1,
+    1.085
+   ],
+   "yaw": 70
+  }
+ },
+ "grips": {
+  "taste_plate": {
+   "pos": [
+    -0.09,
+    -0.06,
+    0.008
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ]
+  },
+  "taste_plate@pull": {
+   "pos": [
+    0.0,
+    0.075,
+    0.008
+   ],
+   "rot": [
+    0,
+    0,
+    180
+   ]
+  },
+  "shrimp0": {
+   "pos": [
+    0.0,
+    0.0,
+    0.004
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ]
+  },
+  "grinder": {
+   "pos": [
+    0.0,
+    -0.085,
+    0.03
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ]
+  },
+  "grinder@pull": {
+   "pos": [
+    0.0,
+    0.085,
+    0.03
+   ],
+   "rot": [
+    0,
+    0,
+    180
+   ]
+  },
+  "grinder@hold": {
+   "pos": [
+    0.06,
+    0.035,
+    0.15
+   ],
+   "rot": [
+    0,
+    0,
+    90
+   ]
+  },
+  "grinder_crank": {
+   "pos": [
+    0.105,
+    0.0,
+    0.05
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ]
+  },
+  "pen": {
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "cameras": {
+  "OPEN5": {
+   "pos": [
+    1.5,
+    -0.12,
+    1.98
+   ],
+   "look": [
+    0.05,
+    -0.02,
+    1.3
+   ],
+   "lens": 24,
+   "focus": [
+    0.1,
+    -0.1,
+    1.3
+   ],
+   "fstop": 5.6
+  },
+  "PAT_MS5": {
+   "pos": [
+    -0.55,
+    -1.05,
+    1.55
+   ],
+   "look": [
+    -0.18,
+    0.5,
+    1.36
+   ],
+   "lens": 34,
+   "focus": "patrick_head",
+   "fstop": 3.2
+  },
+  "PAT_CU5": {
+   "pos": [
+    -0.6,
+    -0.45,
+    1.68
+   ],
+   "look": [
+    -0.22,
+    0.62,
+    1.58
+   ],
+   "lens": 38,
+   "focus": "patrick_head",
+   "fstop": 2.6
+  },
+  "BIO5": {
+   "pos": [
+    0.75,
+    -0.25,
+    1.62
+   ],
+   "look": [
+    -0.19,
+    0.68,
+    1.47
+   ],
+   "lens": 28,
+   "focus": "patrick_head",
+   "fstop": 3.2
+  },
+  "BIO5B": {
+   "pos": [
+    0.4,
+    -0.15,
+    1.52
+   ],
+   "look": [
+    -0.2,
+    0.7,
+    1.52
+   ],
+   "lens": 34,
+   "focus": "patrick_head",
+   "fstop": 2.8
+  },
+  "BEAR_CU5": {
+   "pos": [
+    0.0,
+    0.42,
+    1.76
+   ],
+   "look": [
+    0.32,
+    -0.74,
+    1.86
+   ],
+   "lens": 32,
+   "focus": "bear_head",
+   "fstop": 2.6
+  },
+  "MONT_A": {
+   "pos": [
+    -0.5,
+    -0.55,
+    1.62
+   ],
+   "look": [
+    -0.22,
+    0.64,
+    1.55
+   ],
+   "lens": 32,
+   "focus": "patrick_head",
+   "fstop": 2.4
+  },
+  "MONT_B": {
+   "pos": [
+    -0.05,
+    -0.55,
+    1.55
+   ],
+   "look": [
+    -0.22,
+    0.64,
+    1.47
+   ],
+   "lens": 36,
+   "focus": "patrick_head",
+   "fstop": 2.8
+  },
+  "MONT_C": {
+   "pos": [
+    0.3,
+    0.55,
+    1.7
+   ],
+   "look": [
+    0.15,
+    -0.45,
+    1.52
+   ],
+   "lens": 28,
+   "focus": [
+    0.07,
+    -0.3,
+    1.3
+   ],
+   "fstop": 4.0
+  },
+  "WIDE5": {
+   "pos": [
+    1.85,
+    0.2,
+    1.72
+   ],
+   "look": [
+    -0.1,
+    0.02,
+    1.3
+   ],
+   "lens": 28,
+   "focus": [
+    -0.1,
+    0.1,
+    1.2
+   ],
+   "fstop": 5.0
+  },
+  "GRIND_MS": {
+   "pos": [
+    -0.8,
+    -0.7,
+    1.52
+   ],
+   "look": [
+    -0.6,
+    0.35,
+    1.35
+   ],
+   "lens": 32,
+   "focus": [
+    -0.62,
+    0.3,
+    1.3
+   ],
+   "fstop": 3.5
+  },
+  "GRIND_CU": {
+   "pos": [
+    -0.6,
+    -0.2,
+    1.3
+   ],
+   "look": [
+    -0.63,
+    0.22,
+    1.22
+   ],
+   "lens": 38,
+   "focus": [
+    -0.63,
+    0.2,
+    1.2
+   ],
+   "fstop": 3.2
+  },
+  "END5P": {
+   "pos": [
+    -0.56,
+    -0.72,
+    1.5
+   ],
+   "look": [
+    -0.48,
+    0.55,
+    1.62
+   ],
+   "lens": 32,
+   "focus": "patrick_head",
+   "fstop": 3.2
+  }
+ }
+}

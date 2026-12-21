@@ -1,0 +1,376 @@
+{
+ "episode": 5,
+ "title": {
+  "en": "The Toothless Food Critic",
+  "zh": "沒有牙齒，還是升職了"
+ },
+ "duration_s": 41.2,
+ "trait": {
+  "subject": "platypus",
+  "facts": [
+   "Adult platypuses have no teeth. Juveniles have true teeth (molars/premolars) that are shed around the time they leave the nesting burrow and start eating solid food; adults grind prey into a fine paste between rough horny (keratin) pads at the back of the jaws (Australian Platypus Conservancy, Some platypus myths, https://platypus.asn.au/platypus-myths/; San Diego Zoo, Platypus, https://animals.sandiegozoo.org/animals/platypus).",
+   "Cheek pouches store prey while the platypus is underwater; it eats at the surface (same sources).",
+   "Myth avoided: 'platypuses use gravel to help mash their food'. APC calls this a myth - mud or sand in the cheek pouches is an incidental inconvenience; the pads grind on their own. (The San Diego Zoo page repeats the gravel claim, so it is not used as a source for that point.)"
+  ],
+  "rules": [
+   "Never present grit, sand or gravel as a grinding tool; grit is not mentioned at all.",
+   "The joke is the manager's logic (grinding pads = built-in coffee grinder), not wrong biology.",
+   "Patrick still wears the SECURITY badge from EP04 (continuity gag: 'I am security.').",
+   "Only two speaking characters; the manager is text on the register screen only (no voice, no face)."
+  ]
+ },
+ "beats": [
+  {
+   "id": "B1",
+   "t": [
+    0,
+    4.510000000000001
+   ],
+   "name": "Cold open: the tasting plate"
+  },
+  {
+   "id": "B2",
+   "t": [
+    4.510000000000001,
+    8.84
+   ],
+   "name": "The manager notices"
+  },
+  {
+   "id": "B3",
+   "t": [
+    8.84,
+    15.6
+   ],
+   "name": "Biology"
+  },
+  {
+   "id": "B4",
+   "t": [
+    15.6,
+    22.16
+   ],
+   "name": "Promotion"
+  },
+  {
+   "id": "B5",
+   "t": [
+    22.16,
+    28.959999999999997
+   ],
+   "name": "Tasting montage"
+  },
+  {
+   "id": "B6",
+   "t": [
+    28.959999999999997,
+    34.21
+   ],
+   "name": "Reversal: one coffee"
+  },
+  {
+   "id": "B7",
+   "t": [
+    34.21,
+    41.2
+   ],
+   "name": "Ending"
+  }
+ ],
+ "lines": [
+  {
+   "id": "L01",
+   "beat": "B1",
+   "who": "bear",
+   "at": 0.3,
+   "en": "Taste this. Critic.",
+   "zh": "嚐嚐這個。評論家。",
+   "sentence_pause": 0.3
+  },
+  {
+   "id": "L02",
+   "beat": "B1",
+   "who": "patrick",
+   "at": 2.66,
+   "en": "I have no teeth.",
+   "zh": "我沒有牙齒。"
+  },
+  {
+   "id": "L03",
+   "beat": "B2",
+   "who": "patrick",
+   "at": 6.77,
+   "en": "That is the problem.",
+   "zh": "問題就在這裡。"
+  },
+  {
+   "id": "L04",
+   "beat": "B3",
+   "who": "patrick",
+   "at": 8.94,
+   "en": "Adults lose our teeth.",
+   "zh": "成年後牙齒會脫落。"
+  },
+  {
+   "id": "L05",
+   "beat": "B3",
+   "who": "patrick",
+   "at": 11.26,
+   "en": "We grind with pads instead.",
+   "zh": "我們改用研磨墊。"
+  },
+  {
+   "id": "L06",
+   "beat": "B3",
+   "who": "bear",
+   "at": 14.02,
+   "en": "Built-in equipment.",
+   "zh": "內建設備。"
+  },
+  {
+   "id": "L07",
+   "beat": "B4",
+   "who": "patrick",
+   "at": 17.96,
+   "en": "I am security.",
+   "zh": "我是保全。"
+  },
+  {
+   "id": "L08",
+   "beat": "B5",
+   "who": "patrick",
+   "at": 22.26,
+   "en": "Cheek pouches. For storage.",
+   "zh": "頰囊。用來存放。",
+   "sentence_pause": 0.3
+  },
+  {
+   "id": "L09",
+   "beat": "B5",
+   "who": "patrick",
+   "at": 25.49,
+   "en": "Still not a grinder.",
+   "zh": "還不是磨豆機。"
+  },
+  {
+   "id": "L10",
+   "beat": "B5",
+   "who": "bear",
+   "at": 27.55,
+   "en": "Notes taken.",
+   "zh": "筆記完成。"
+  },
+  {
+   "id": "L11",
+   "beat": "B6",
+   "who": "patrick",
+   "at": 31.32,
+   "en": "By hand. Apparently.",
+   "zh": "用手搖。顯然。",
+   "sentence_pause": 0.3
+  },
+  {
+   "id": "L12",
+   "beat": "B7",
+   "who": "patrick",
+   "at": 34.31,
+   "en": "No teeth. Three jobs.",
+   "zh": "沒牙齒。三份工作。",
+   "sentence_pause": 0.3
+  },
+  {
+   "id": "L13",
+   "beat": "B7",
+   "who": "patrick",
+   "at": 37.31,
+   "en": "Still no raise.",
+   "zh": "還是沒加薪。"
+  }
+ ],
+ "manager": [
+  {
+   "id": "M1",
+   "t": [
+    4.61,
+    6.51
+   ],
+   "zh": "經理：派崔克。張嘴。"
+  },
+  {
+   "id": "M2",
+   "t": [
+    15.7,
+    17.7
+   ],
+   "zh": "經理：完美。\\N你現在是磨豆機。"
+  },
+  {
+   "id": "M3",
+   "t": [
+    20.2,
+    22.0
+   ],
+   "zh": "經理：現在你有三份工作。"
+  },
+  {
+   "id": "M4",
+   "t": [
+    29.06,
+    31.06
+   ],
+   "zh": "經理：一杯咖啡。現磨。"
+  }
+ ],
+ "screens": [
+  {
+   "id": "idle",
+   "kind": "idle",
+   "en": "BAR · CRITIC NIGHT\nTASTING MENU",
+   "item": "1 ×  Chef's bites",
+   "zh": ""
+  },
+  {
+   "id": "mouth",
+   "kind": "message",
+   "en": "PATRICK.\nOPEN YOUR MOUTH.",
+   "zh": "派崔克。張嘴。"
+  },
+  {
+   "id": "grinder",
+   "kind": "message",
+   "en": "PERFECT.\nYOU ARE THE GRINDER NOW.",
+   "zh": "完美。你現在是磨豆機。"
+  },
+  {
+   "id": "three",
+   "kind": "message",
+   "en": "NOW YOU ARE\nTHREE JOBS.",
+   "zh": "現在你有三份工作。"
+  },
+  {
+   "id": "coffee",
+   "kind": "message",
+   "en": "ONE COFFEE.\nFRESHLY GROUND.",
+   "zh": "一杯咖啡。現磨。"
+  }
+ ],
+ "cards": [],
+ "hook": {
+  "t": [
+   0.0,
+   2.6
+  ],
+  "y": 130,
+  "en": [
+   "NO TEETH.",
+   "STILL PROMOTED."
+  ],
+  "zh": "沒有牙齒，還是升職了"
+ },
+ "overlays": [
+  {
+   "id": "pads",
+   "kind": "pad_diagram",
+   "t": [
+    8.79,
+    13.77
+   ],
+   "box": [
+    548,
+    290,
+    500,
+    660
+   ],
+   "title": "鴨嘴獸的嘴",
+   "no_teeth": "沒有牙齒",
+   "pads": "角質研磨墊",
+   "pouch": "頰囊",
+   "l1": "成年後沒有牙齒（幼年的牙會脫落）",
+   "l2": "顎後方的角質研磨墊把食物磨成糊",
+   "l3": "頰囊：水下暫存獵物，浮上水面再吃"
+  }
+ ],
+ "end_title": {
+  "t": [
+   38.97,
+   41.2
+  ],
+  "y": 250
+ },
+ "end_lines": [
+  {
+   "text": "INSTINCT SERVICE  EP.05",
+   "font": "ui_latin_file",
+   "size": 58,
+   "color": [
+    201,
+    164,
+    90
+   ],
+   "stroke": 3
+  },
+  {
+   "text": "THE TOOTHLESS FOOD CRITIC",
+   "font": "ui_latin_file",
+   "size": 84,
+   "color": [
+    246,
+    240,
+    228
+   ],
+   "stroke": 4,
+   "gap": 10
+  },
+  {
+   "text": "成年鴨嘴獸沒有牙齒",
+   "font": "ui_cjk_file",
+   "size": 64,
+   "color": [
+    255,
+    255,
+    255
+   ],
+   "stroke": 4
+  },
+  {
+   "text": "用研磨墊磨食物",
+   "font": "ui_cjk_file",
+   "size": 64,
+   "color": [
+    255,
+    255,
+    255
+   ],
+   "stroke": 4
+  }
+ ],
+ "party": true,
+ "critic": true,
+ "clock": "21:47",
+ "verify": {
+  "keymoments": [
+   0.0,
+   0.5,
+   0.9,
+   1.5,
+   3.3,
+   5.2,
+   7.4,
+   9.5,
+   11.9,
+   14.6,
+   16.3,
+   18.6,
+   20.8,
+   22.9,
+   26.1,
+   28.2,
+   29.7,
+   31.9,
+   34.9,
+   37.9,
+   40.0,
+   41.0
+  ]
+ }
+}

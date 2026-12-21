@@ -1,0 +1,131 @@
+{
+ "_doc": "[start, camera preset (series/set_forest_bar.json + episodes/ep05_toothless_critic/props.json), options]. Times may be line/manager anchors. Same grammar as EP01-EP04.",
+ "shots": [
+  [
+   0.0,
+   "OPEN5",
+   {
+    "push": 0.05
+   }
+  ],
+  [
+   "L02.start-0.2",
+   "PAT_MS5",
+   {
+    "push": 0.04
+   }
+  ],
+  [
+   "M1.t0-0.1",
+   "SCREEN",
+   {
+    "push": 0.06
+   }
+  ],
+  [
+   "M1.t0+1.0",
+   "PAT_CU5",
+   {
+    "push": 0.04
+   }
+  ],
+  [
+   "L04.start-0.2",
+   "BIO5",
+   {
+    "push": 0.04
+   }
+  ],
+  [
+   "L05.start-0.15",
+   "BIO5B",
+   {
+    "push": 0.04
+   }
+  ],
+  [
+   "L06.start-0.2",
+   "BEAR_CU5",
+   {
+    "push": 0.04
+   }
+  ],
+  [
+   "M2.t0-0.1",
+   "SCREEN",
+   {
+    "push": 0.06
+   }
+  ],
+  [
+   "L07.start-0.2",
+   "PAT_MS5",
+   {
+    "push": 0.04
+   }
+  ],
+  [
+   "M3.t0-0.1",
+   "SCREEN",
+   {
+    "push": 0.06
+   }
+  ],
+  [
+   "L08.start-0.25",
+   "MONT_A",
+   {
+    "push": 0.05
+   }
+  ],
+  [
+   "L09.start-0.2",
+   "MONT_B",
+   {
+    "push": 0.04
+   }
+  ],
+  [
+   "L10.start-0.25",
+   "MONT_C",
+   {
+    "push": 0.05
+   }
+  ],
+  [
+   "M4.t0-0.1",
+   "SCREEN",
+   {
+    "push": 0.06
+   }
+  ],
+  [
+   "M4.t0+1.25",
+   "WIDE5",
+   {
+    "push": 0.04
+   }
+  ],
+  [
+   "L11.start+1.25",
+   "GRIND_MS",
+   {
+    "push": 0.04
+   }
+  ],
+  [
+   "L12.start-0.2",
+   "GRIND_CU",
+   {
+    "push": 0.05
+   }
+  ],
+  [
+   "L13.start-0.3",
+   "END5P",
+   {
+    "push": 0.04
+   }
+  ]
+ ]
+}
