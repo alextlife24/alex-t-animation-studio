@@ -295,8 +295,10 @@ def pad_diagram(ov, cfg, out):
     d.text(P(*Q(176, 196)), "GRINDING PADS", font=F_(lab, 26), fill=red)
     d.text(P(*Q(176, 230)), ov["pads"], font=F_(F["ui_cjk_file"], 26), fill=ink)
     poly([Q(212, 192), Q(212, 132)], dim, 2)
-    d.text(P(*Q(292, -62)), ov["pouch"], font=F_(F["ui_cjk_file"], 26), fill=gold)
-    d.text(P(*Q(340, -56)), "cheek pouch", font=F_(F["ui_latin_regular_file"], 20), fill=dim)
+    pf = F_(F["ui_cjk_file"], 26)
+    d.text(P(*Q(274, -62)), ov["pouch"], font=pf, fill=gold)
+    # the English label starts after the measured width of the Chinese one, so the two never overlap
+    d.text(P(*Q(274 + pf.getlength(ov["pouch"]) / k + 10, -56)), "cheek pouch", font=F_(F["ui_latin_regular_file"], 20), fill=dim)
     poly([Q(310, -26), Q(312, 104)], dim, 2)
     yy = oy + 286
     for t, f, c in ((ov["l1"], F["ui_cjk_file"], ink), (ov["l2"], F["ui_cjk_file"], ink), (ov["l3"], F["ui_cjk_regular_file"], dim)):
