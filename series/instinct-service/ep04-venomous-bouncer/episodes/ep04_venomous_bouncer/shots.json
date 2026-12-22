@@ -1,0 +1,131 @@
+{
+ "_doc": "[start, camera preset (series/set_forest_bar.json + episodes/ep04_venomous_bouncer/props.json), options]. Same grammar as EP01-EP03. Longest shot 5.1 s (the biology shot under the diagram).",
+ "shots": [
+  [
+   0.0,
+   "OPEN4",
+   {
+    "push": 0.06
+   }
+  ],
+  [
+   2.05,
+   "PAT_MS4",
+   {
+    "push": 0.05
+   }
+  ],
+  [
+   4.1,
+   "TAB",
+   {
+    "push": 0.06
+   }
+  ],
+  [
+   5.65,
+   "ANKLE",
+   {
+    "push": 0.06
+   }
+  ],
+  [
+   10.75,
+   "PAT_LOW",
+   {
+    "push": 0.05
+   }
+  ],
+  [
+   12.55,
+   "BEAR_CU4",
+   {
+    "push": 0.05
+   }
+  ],
+  [
+   14.1,
+   "TAB",
+   {
+    "push": 0.06
+   }
+  ],
+  [
+   16.05,
+   "PAT_CU4",
+   {
+    "push": 0.05
+   }
+  ],
+  [
+   17.9,
+   "TAB",
+   {
+    "push": 0.07
+   }
+  ],
+  [
+   19.4,
+   "MONT1",
+   {
+    "push": 0.06
+   }
+  ],
+  [
+   22.3,
+   "MONT2",
+   {
+    "push": 0.05
+   }
+  ],
+  [
+   25.35,
+   "MONT3",
+   {
+    "push": 0.05
+   }
+  ],
+  [
+   27.6,
+   "REV",
+   {
+    "push": 0.05
+   }
+  ],
+  [
+   30.7,
+   "PAT_CU4",
+   {
+    "push": 0.05
+   }
+  ],
+  [
+   32.35,
+   "TAB",
+   {
+    "push": 0.06
+   }
+  ],
+  [
+   34.3,
+   "TAG",
+   {
+    "push": 0.05
+   }
+  ],
+  [
+   36.5,
+   "END4",
+   {
+    "push": 0.05
+   }
+  ],
+  [
+   39.4,
+   "END5",
+   {
+    "push": 0.04
+   }
+  ]
+ ]
+}

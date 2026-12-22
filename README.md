@@ -19,6 +19,7 @@ series/
 | EP.01 | 沒有牛奶，但有亮點｜No Milk. Quite a Glow. | 90 秒，1080×1920，30 fps | [ep01-no-milk](series/instinct-service/ep01-no-milk/) | [Release](https://github.com/alextlife24/alex-t-animation-studio/releases/tag/instinct-service-ep01-v1.0.0) |
 | EP.02 | 閉眼服務｜Service with Eyes Closed | 90 秒，1080×1920，30 fps | [ep02-eyes-closed](series/instinct-service/ep02-eyes-closed/) | [Release](https://github.com/alextlife24/alex-t-animation-studio/releases/tag/instinct-service-ep02-v1.0.0) |
 | EP.03 | 沒有胃，還要試吃？｜The Taster With No Stomach | 57.5 秒，1080×1920、30 fps（Blender） | [ep03-no-stomach](series/instinct-service/ep03-no-stomach/) | [Release](https://github.com/alextlife24/alex-t-animation-studio/releases/tag/instinct-service-ep03-v1.0.0) |
+| EP.04 | 腳踝有毒，錄取了｜The Venomous Bouncer | 42 秒，1080×1920、30 fps（Blender） | [ep04-venomous-bouncer](series/instinct-service/ep04-venomous-bouncer/) | [Release](https://github.com/alextlife24/alex-t-animation-studio/releases/tag/instinct-service-ep04-v1.0.0) |
 
 ## 規則
 

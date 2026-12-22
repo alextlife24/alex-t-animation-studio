@@ -1,0 +1,34 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Microsoft JhengHei,62,&H00FFFFFF,&H00FFFFFF,&H00141414,&H96000000,-1,0,0,0,100,100,1,0,1,3.2,1.6,2,90,90,360,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.19,0:00:02.01,Sub,,0,0,0,,{\fad(90,120)}有人插隊。
+Dialogue: 0,0:00:02.09,0:00:04.07,Sub,,0,0,0,,{\fad(90,120)}我只是員工。
+Dialogue: 0,0:00:04.15,0:00:05.55,Sub,,0,0,0,,{\fad(90,120)}{\c&H5CC8F0&}經理：派崔克。你的腳踝。
+Dialogue: 0,0:00:05.74,0:00:07.41,Sub,,0,0,0,,{\fad(90,120)}腳踝怎麼了？
+Dialogue: 0,0:00:07.49,0:00:10.78,Sub,,0,0,0,,{\fad(90,120)}雄性鴨嘴獸的腳踝有毒刺。
+Dialogue: 0,0:00:10.86,0:00:12.53,Sub,,0,0,0,,{\fad(90,120)}就在腳踝上。
+Dialogue: 0,0:00:12.61,0:00:14.12,Sub,,0,0,0,,{\fad(90,120)}真應景。
+Dialogue: 0,0:00:14.20,0:00:15.90,Sub,,0,0,0,,{\fad(90,120)}{\c&H5CC8F0&}經理：完美。今晚你負責保全。
+Dialogue: 0,0:00:16.12,0:00:17.90,Sub,,0,0,0,,{\fad(90,120)}我是服務生。
+Dialogue: 0,0:00:17.98,0:00:19.30,Sub,,0,0,0,,{\fad(90,120)}{\c&H5CC8F0&}經理：現在兩個都是。
+Dialogue: 0,0:00:19.54,0:00:21.36,Sub,,0,0,0,,{\fad(90,120)}請在這裡等。
+Dialogue: 0,0:00:21.44,0:00:22.56,Sub,,0,0,0,,{\fad(90,120)}別緊張。
+Dialogue: 0,0:00:22.64,0:00:24.18,Sub,,0,0,0,,{\fad(90,120)}不要推擠。
+Dialogue: 0,0:00:24.26,0:00:25.51,Sub,,0,0,0,,{\fad(90,120)}排好隊。
+Dialogue: 0,0:00:25.59,0:00:26.86,Sub,,0,0,0,,{\fad(90,120)}謝謝合作。
+Dialogue: 0,0:00:26.94,0:00:28.70,Sub,,0,0,0,,{\fad(90,120)}隊伍好有禮貌。
+Dialogue: 0,0:00:28.78,0:00:30.70,Sub,,0,0,0,,{\fad(90,120)}保全做得很好。
+Dialogue: 0,0:00:30.78,0:00:32.37,Sub,,0,0,0,,{\fad(90,120)}我什麼都沒做。
+Dialogue: 0,0:00:32.45,0:00:34.15,Sub,,0,0,0,,{\fad(90,120)}{\c&H5CC8F0&}經理：正是如此。\N恐懼很有效率。
+Dialogue: 0,0:00:34.39,0:00:36.53,Sub,,0,0,0,,{\fad(90,120)}我來端菜的。
+Dialogue: 0,0:00:36.61,0:00:39.00,Sub,,0,0,0,,{\fad(90,120)}現在我在守門。
