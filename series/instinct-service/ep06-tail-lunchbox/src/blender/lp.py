@@ -2,6 +2,7 @@
 object transform alone carries the animation. Every polygon is flat shaded: visible facets are the look."""
 import math
 import random
+import zlib
 
 import bmesh
 import bpy
@@ -74,7 +75,7 @@ def _finish(name, bm, material, col, xform=None, jitter=0.0, seed=None):
     if xform is not None:
         bmesh.ops.transform(bm, matrix=xform, verts=bm.verts)
     if jitter:
-        r = random.Random(seed if seed is not None else hash(name) & 0xFFFF)
+        r = random.Random(seed if seed is not None else zlib.crc32(name.encode()) & 0xFFFF)
         for v in bm.verts:
             v.co += Vector((r.uniform(-1, 1), r.uniform(-1, 1), r.uniform(-1, 1))) * jitter
     for f in bm.faces:

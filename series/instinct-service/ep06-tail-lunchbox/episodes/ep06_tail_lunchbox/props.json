@@ -89,9 +89,9 @@
    "badge_security": {
     "parent": "patrick.body",
     "pos": [
-     -0.1,
-     0.198,
-     0.35
+     -0.105,
+     0.222,
+     0.375
     ],
     "rot": [
      -10,

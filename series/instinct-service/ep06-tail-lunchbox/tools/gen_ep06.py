@@ -34,7 +34,7 @@ SEQ = [
     ("L10", "B5", "patrick", "You are a customer.", "你是客人。", None),
     ("L11", "B5", "bear", "Tonight, family.", "今晚，是家人。", None),
     ("L12", "B5", "bear", "Eat. Before it gets cold.", "吃吧。趁熱。", {"cut": [0.15, 0.5], "pause": 0.25, "dur": 2.54}),
-    ("M", "M4", "fine", 2.4, "經理：好吧。一盤。\\N為了士氣。"),
+    ("M", "M4", "fine", 2.65, "經理：好吧。一盤。\\N為了士氣。"),
     ("L13", "B6", "patrick", "Generous.", "真大方。", None),
     ("L14", "B7", "patrick", "Merry Christmas.", "聖誕快樂。", None),
     ("L15", "B7", "bear", "Merry Christmas, Patrick.", "聖誕快樂，派崔克。", None),
@@ -43,7 +43,6 @@ SEQ = [
 GAP, T0 = 0.26, 0.30
 _man = f"build/{EP}/voice_manifest.json"
 DURS = {k: v["dur"] for k, v in json.load(open(_man, encoding="utf-8")).items()} if os.path.exists(_man) else {}
-DURS["L12"] = 2.513   # the slot L12 was cut to; its re-recorded take is 7 ms shorter
 lines, MANAGER, t = [], [], T0
 for e in SEQ:
     if e[0] == "M":
@@ -101,7 +100,7 @@ script = {
     ],
     "cards": [],
     "hook": {"t": [0.0, 2.6], "y": 130, "en": ["HIS TAIL IS", "A LUNCHBOX."], "zh": "他的尾巴是便當盒"},
-    "overlays": [{"id": "tail", "kind": "tail_diagram", "t": [round(AT["M2"] + 1.35, 2), round(AT["L06"] - 0.25, 2)],
+    "overlays": [{"id": "tail", "kind": "tail_diagram", "t": [round(AT["M2"] + 2.0, 2), round(AT["L06"] - 0.25, 2)],
                   "box": [548, 290, 500, 640], "title": "鴨嘴獸的尾巴", "fat": "脂肪儲備", "stab": "游泳時的穩定器",
                   "l1": "寬扁的尾巴用來儲存脂肪", "l2": "游泳時也幫忙穩定身體", "l3": "有脂肪儲備，不等於吃飽了"}],
     "end_title": {"t": [END_T0, DUR], "y": 250},
@@ -129,7 +128,7 @@ GIFT = [-0.5, -0.78, 0.66, 0.62]  # x, y, side, height: the big present he stand
 PAT0 = {"pos": [-0.22, 0.64, 0.97], "yaw": 192}
 PAT_TURN = {"pos": [-0.26, 0.66, 0.97], "yaw": 128}
 PAT_END = {"pos": [-0.5, -0.62, 0.97], "yaw": -8}
-CUT = "L14.start-0.2"             # he changes sides on this cut
+CUT = "L14.start-0.1"             # he changes sides on this cut
 BITES = {"bite0": ("bear_plate", [-0.02, 0.085, 0.024]), "bite1": ("bear_plate", [-0.02, -0.062, 0.024]), "bite2": ("bear_plate", [0.005, -0.03, 0.03]),
          "bite3": ("staff_plate", [-0.045, -0.04, 0.024]), "bite4": ("staff_plate", [0.0, -0.05, 0.024]), "bite5": ("bear_plate", [0.02, -0.07, 0.024])}
 GUESTS = [  # background diners by the tree (no lines); id, kind, outfit, hat, scale, extras, (x, y, yaw)
@@ -148,7 +147,7 @@ props = {
         "guests": [dict(id=g, kind=k, outfit=o, hat=h, scale=s, pos=[p[0], p[1], 0.39 * s], yaw=p[2], **x) for g, k, o, h, s, x, p in GUESTS],
         "supper": {"bites": len(BITES), "gift": GIFT},
         "attach": {
-            "badge_security": {"parent": "patrick.body", "pos": [-0.1, 0.198, 0.35], "rot": [-10, 0, -14]},
+            "badge_security": {"parent": "patrick.body", "pos": [-0.105, 0.222, 0.375], "rot": [-10, 0, -14]},
             **{n: {"parent": f"prop:{pl}", "pos": p, "rot": [0, 0, 40 * i]} for i, (n, (pl, p)) in enumerate(BITES.items())},
         },
     },
@@ -181,52 +180,51 @@ props = {
 }
 
 # ------------------------------------------------------------------ shots
+# every shot is held for at least 2 s: in the quick exchanges the next voice starts ~0.3 s before the cut to its speaker
 shots = [
     [0.0, "OPEN6", {"push": 0.05}],
-    ["L02.start-0.2", "PAT_HOOK6", {"push": 0.04}],
     ["M1.t0-0.1", "SCREEN", {"push": 0.06}],
-    ["M1.t0+1.05", "TAKE6", {"push": 0.04}],
-    ["L03.start-0.15", "PAT_CU6", {"push": 0.04}],
+    ["M1.t0+1.95", "TAKE6", {"push": 0.04}],
     ["M2.t0-0.1", "SCREEN", {"push": 0.06}],
-    ["M2.t0+1.3", "TAIL6", {"push": 0.04}],
+    ["M2.t0+1.95", "TAIL6", {"push": 0.04}],
     ["L05.start-0.15", "TAIL6B", {"push": 0.04}],
-    ["L06.start-0.2", "BEAR_CU6", {"push": 0.04}],
-    ["L07.start-0.2", "PAT_CU6", {"push": 0.04}],
+    ["L05.end+0.03", "BEAR_CU6", {"push": 0.04}],
+    ["L07.start", "PAT_CU6", {"push": 0.04}],
     ["M3.t0-0.1", "SCREEN", {"push": 0.06}],
-    ["L08.start-0.2", "PAT_MS6", {"push": 0.05}],
-    ["L09.start-0.2", "PUSH6", {"push": 0.05}],
-    ["L10.start-0.2", "PAT_FR6", {"push": 0.04}],
-    ["L11.start-0.2", "BEAR_CU6", {"push": 0.05}],
-    ["L12.start-0.15", "SHARE6", {"push": 0.05}],
-    ["M4.t0-0.1", "SCREEN", {"push": 0.06}],
-    ["M4.t0+1.35", "BACK6", {"push": 0.04}],
+    ["L08.start-0.42", "PAT_MS6", {"push": 0.05}],
+    ["L09.start-0.38", "PUSH6", {"push": 0.05}],
+    ["L10.start+0.25", "PAT_FR6", {"push": 0.04}],
+    ["L11.start+0.32", "BEAR_CU6", {"push": 0.05}],
+    ["L12.start+0.73", "SHARE6", {"push": 0.05}],
+    ["M4.t0-0.02", "SCREEN", {"push": 0.06}],
+    ["M4.t0+2.02", "BACK6", {"push": 0.04}],
     [CUT, "TWO6", {"push": 0.03}],
-    ["L15.start-0.15", "REAR6", {"push": 0.05}],
-    ["L16.start-0.25", "END6", {"push": 0.03}],
+    ["L15.start+0.1", "REAR6", {"push": 0.05}],
+    ["L16.start", "END6", {"push": 0.03}],
 ]
 shots_doc = {"_doc": "[start, camera preset (series/set_forest_bar.json + episodes/ep06_tail_lunchbox/props.json), options]. "
                      "Times may be line/manager anchors. Same grammar as EP01-EP05.", "shots": shots}
 
 # ------------------------------------------------------------------ acting
-pat = {"root": [[0, PAT0], ["M2.t0+1.0", PAT0], ["M2.t0+1.75", PAT_TURN, 0.75], ["L06.start-0.1", PAT_TURN], ["L06.start+0.6", PAT0, 0.6],
+pat = {"root": [[0, PAT0], ["M2.t0+1.55", PAT0], ["M2.t0+2.3", PAT_TURN, 0.75], ["L06.start-0.1", PAT_TURN], ["L06.start+0.6", PAT0, 0.6],
                 [CUT, PAT0], [CUT, PAT_END, 0.0]],
        "channels": {}, "hands": {"L": [[0, "prop:staff_plate@L"]], "R": [[0, {"carry": "staff_plate", "pos": SP_HOLD, "rot": [0, 0, 0]}]]}, "blinks": []}
 C = pat["channels"]
 C["head"] = [[0, [-10, 4, 0]], ["L01.start+0.5", [2, 12, 0], 0.35], ["L02.start", [6, 0, 0], 0.3],
-             ["M1.t0+0.1", [-4, -26, 0], 0.35], ["M1.t0+1.0", [-16, -14, 0], 0.4], ["M1.t0+1.9", [-18, -18, 0], 0.4],
-             ["L03.start", [6, -4, 0], 0.3],
-             ["M2.t0+0.1", [-4, -26, 0], 0.35], ["M2.t0+1.75", [-16, 62, 0], 0.6],          # looks back at his own tail
+             ["M1.t0+0.1", [-4, -26, 0], 0.35], ["M1.t0+1.9", [-16, -14, 0], 0.4], ["M1.t0+2.3", [-16, -16, 0], 0.4],
+             ["L03.start+0.45", [4, -4, 0], 0.4],
+             ["M2.t0+0.1", [-4, -26, 0], 0.35], ["M2.t0+2.3", [-16, 62, 0], 0.6],          # looks back at his own tail
              ["L04.start+0.2", [4, 48, 0], 0.4], ["L05.start+0.3", [-10, 58, 0], 0.4], ["L05.end", [2, 48, 0], 0.4],
              ["L06.start+0.5", [0, 8, 0], 0.5], ["L07.start", [6, 0, 0], 0.3],
              ["M3.t0+0.1", [-4, -26, 0], 0.35], ["L08.start", [8, 0, 0], 0.3],
              ["L09.start+0.3", [-12, 10, 0], 0.4], ["L10.start", [4, 12, 0], 0.3], ["L11.end", [2, 12, 0], 0.3],
-             ["L12.start+0.4", [-14, 4, 0], 0.4], ["L12.end-0.5", [2, 6, 0], 0.35],
-             ["M4.t0+0.1", [-4, -26, 0], 0.35], ["M4.t0+1.35", [-10, -16, 0], 0.4], ["M4.t1", [-16, 0, 0], 0.4],
-             ["L13.start+0.1", [7, 0, 3], 0.3],
+             ["L12.start+0.7", [-14, 4, 0], 0.4], ["L12.end-0.3", [2, 6, 0], 0.35],
+             ["M4.t0+0.1", [-4, -26, 0], 0.35], ["M4.t0+2.0", [-10, -16, 0], 0.4], ["M4.t1", [-16, 0, 0], 0.4],
+             ["L13.start+0.2", [7, 0, 3], 0.35],
              [CUT, [7, 0, 3]], [CUT, [2, -26, 0], 0.0], ["L14.end", [2, -24, 0], 0.4], ["L15.start+0.4", [-12, -8, 0], 0.5],
              ["L16.start-0.3", [6, 2, 0], 0.45], ["L16.end+0.3", [5, 2, 3], 0.6]]
-C["look"] = [[0, [0, -0.5]], ["L01.start+0.5", [0.2, 0.1], 0.3], ["M1.t0+0.1", [-0.6, -0.2], 0.25], ["M1.t0+1.0", [-0.2, -0.6], 0.3],
-             ["L03.start", [0, 0.1], 0.3], ["M2.t0+0.1", [-0.6, -0.2], 0.25], ["M2.t0+1.75", [0.4, -0.6], 0.3], ["L04.start+0.2", [0, 0], 0.3],
+C["look"] = [[0, [0, -0.5]], ["L01.start+0.5", [0.2, 0.1], 0.3], ["M1.t0+0.1", [-0.6, -0.2], 0.25], ["M1.t0+1.9", [-0.2, -0.6], 0.3],
+             ["L03.start+0.45", [0, 0.1], 0.3], ["M2.t0+0.1", [-0.6, -0.2], 0.25], ["M2.t0+2.3", [0.4, -0.6], 0.3], ["L04.start+0.2", [0, 0], 0.3],
              ["L05.start+0.3", [0.4, -0.6], 0.3], ["L05.end", [0, 0], 0.3], ["M3.t0+0.1", [-0.6, -0.2], 0.25], ["L08.start", [0, 0.1], 0.3],
              ["L09.start+0.3", [0.1, -0.6], 0.3], ["L10.start", [0.1, 0.1], 0.3], ["L12.start+0.4", [0, -0.6], 0.3], ["L12.end-0.4", [0, 0], 0.3],
              ["M4.t0+0.1", [-0.6, -0.2], 0.25], ["M4.t1", [0, -0.5], 0.3], ["L13.start", [0, 0.1], 0.3],
@@ -240,9 +238,9 @@ C["smile"] = [[0, 0.3], ["M1.t0+0.2", 0.0, 0.2], ["L11.end", 0.35, 0.4], ["M4.t0
 C["lid"] = [[0, 0.12], ["L07.start", 0.25, 0.4], ["L09.start", 0.1, 0.3], ["L13.start", 0.38, 0.3], ["L14.start", 0.15, 0.3], ["L16.start", 0.24, 0.4]]
 C["bowtie_tilt"] = [[0, 11]]
 C["swallow"] = [[0, 0]]
-C["lean"] = [[0, 0], ["M1.t0+0.9", 0], ["M1.t0+1.5", 14, 0.5], ["M1.t0+1.95", 14], ["L03.start+0.1", 0, 0.4],
-             ["L12.start", 0], ["L12.start+0.4", 15, 0.35], ["L12.start+0.6", 15], ["L12.start+1.3", 0, 0.4],
-             ["M4.t0+1.3", 0], ["M4.t0+1.6", 14, 0.3], ["M4.t0+1.95", 14], ["M4.t0+2.5", 0, 0.4],
+C["lean"] = [[0, 0], ["M1.t0+1.6", 0], ["M1.t0+2.2", 14, 0.5], ["M1.t0+2.65", 14], ["M1.t0+3.15", 3, 0.45], ["M1.t0+3.7", 0, 0.4],
+             ["L12.start+0.35", 0], ["L12.start+0.8", 15, 0.4], ["L12.start+1.0", 15], ["L12.start+1.7", 0, 0.4],
+             ["M4.t0+1.75", 0], ["M4.t0+2.05", 14, 0.3], ["M4.t0+2.4", 14], ["M4.t0+2.95", 0, 0.4],
              ["L14.start+1.0", 0], ["L14.start+1.4", 12, 0.35], ["L14.start+1.6", 12], ["L14.start+2.0", 0, 0.35]]
 # the tail: resting, lifted into view for the biology beat, then patting the present he stands on
 pats = []
@@ -252,9 +250,9 @@ for i in range(N_PAT):
     tt = p0 + i * 0.42
     pats += [[round(tt, 2), -22, 0.2], [round(tt + 0.2, 2), -47, 0.16]]
 PAT_HITS = [round(p0 + i * 0.42 + 0.2, 2) for i in range(N_PAT)]
-C["tail_lift"] = [[0, 0], ["M2.t0+1.2", 0], ["M2.t0+1.95", 34, 0.7], ["L05.start+0.3", 34], ["L05.start+0.8", 22, 0.4], ["L05.end", 34, 0.4],
+C["tail_lift"] = [[0, 0], ["M2.t0+1.75", 0], ["M2.t0+2.5", 34, 0.7], ["L05.start+0.3", 34], ["L05.start+0.8", 22, 0.4], ["L05.end", 34, 0.4],
                   ["L06.start+0.5", 0, 0.5], [CUT, 0], [CUT, -40, 0.0], [round(p0 - 0.25, 2), -44]] + pats
-C["tail_wag"] = [[0, 0], ["M2.t0+1.95", 0], ["L04.start+0.5", 9, 0.4], ["L04.start+1.0", -7, 0.4], ["L04.start+1.5", 0, 0.4],
+C["tail_wag"] = [[0, 0], ["M2.t0+2.5", 0], ["L04.start+0.5", 9, 0.4], ["L04.start+1.0", -7, 0.4], ["L04.start+1.5", 0, 0.4],
                  ["L05.start+0.6", 14, 0.4], ["L05.start+1.05", -14, 0.4], ["L05.start+1.5", 12, 0.4], ["L05.end+0.1", 0, 0.4]]
 
 
@@ -296,13 +294,13 @@ B["lean"] = [[0, 18], ["L02.start", 4, 0.5], ["L09.start-0.1", 4], ["L09.start+0
 PL, PR = pat["hands"]["L"], pat["hands"]["R"]
 BL, BR = bear["hands"]["L"], bear["hands"]["R"]
 # M1: he hands his plate in beside the register
-PL += [["M1.t0+0.95", "prop:staff_plate@L"], ["M1.t0+1.3", "rest", 0.3]]
-PR += [["M1.t0+0.95", {"carry": "staff_plate", "pos": SP_HOLD, "rot": [0, 0, 0]}],
-       ["M1.t0+1.75", {"carry": "staff_plate", "pos": SP_GONE, "rot": [0, 0, 0]}, 0.7], ["M1.t0+1.95", "prop:staff_plate"], ["L03.start+0.1", "rest", 0.35]]
-props_ev["staff_plate"] = [[0, "grab", "patrick.R", {}], ["M1.t0+1.85", "release", {"place": {"pos": SP_GONE, "yaw": 0}, "dur": 0.08}]]
+PL += [["M1.t0+1.7", "prop:staff_plate@L"], ["M1.t0+2.05", "rest", 0.3]]
+PR += [["M1.t0+1.7", {"carry": "staff_plate", "pos": SP_HOLD, "rot": [0, 0, 0]}],
+       ["M1.t0+2.5", {"carry": "staff_plate", "pos": SP_GONE, "rot": [0, 0, 0]}, 0.7], ["M1.t0+2.7", "prop:staff_plate"], ["M1.t0+3.15", "rest", 0.4]]
+props_ev["staff_plate"] = [[0, "grab", "patrick.R", {}], ["M1.t0+2.6", "release", {"place": {"pos": SP_GONE, "yaw": 0}, "dur": 0.08}]]
 # the turn: paws stay on the bar edge as far as they reach, then hang by his sides
 for H in (PL, PR):
-    H += [["M2.t0+0.95", "rest"], ["M2.t0+1.6", "home", 0.5], ["L06.start-0.1", "home"], ["L06.start+0.6", "rest", 0.5]]
+    H += [["M2.t0+1.5", "rest"], ["M2.t0+2.15", "home", 0.5], ["L06.start-0.1", "home"], ["L06.start+0.6", "rest", 0.5]]
 # L08: counts three jobs - both paws up
 PL += [["L08.start-0.1", "rest"], ["L08.start+0.25", {"body": [-0.3, 0.3, 0.42]}, 0.3], ["L08.end-0.1", {"body": [-0.3, 0.3, 0.42]}], ["L08.end+0.2", "rest", 0.3]]
 PR += [["L08.start-0.1", "rest"], ["L08.start+0.25", {"body": [0.3, 0.3, 0.42]}, 0.3], ["L08.end-0.1", {"body": [0.3, 0.3, 0.42]}], ["L08.end+0.2", "rest", 0.3]]
@@ -311,14 +309,14 @@ BL += [["L09.start-0.25", "rest"], ["L09.start+0.1", "prop:bear_plate", 0.32], [
        ["L09.start+1.0", {"carry": "bear_plate", "pos": BP1, "rot": [0, 0, 0]}, 0.75], ["L09.start+1.15", "prop:bear_plate"], ["L10.start+0.4", "rest", 0.5]]
 props_ev["bear_plate"] = [["L09.start+0.2", "grab", "bear.L", {"snap": 0.05}], ["L09.start+1.08", "release", {"place": {"pos": BP1, "yaw": 0}, "dur": 0.06}]]
 # L12: both take a bite from the shared plate
-bite("bite0", AT["L12"] + 0.45, "patrick", "L")
-PL += [[round(AT["L12"] + 1.45, 2), "rest", 0.4]]
-bite("bite1", AT["L12"] + 1.35, "bear", "L", 4, [0.0, 0.36, -0.11])
+bite("bite0", AT["L12"] + 0.85, "patrick", "L")
+PL += [[round(AT["L12"] + 1.85, 2), "rest", 0.4]]
+bite("bite1", AT["L12"] + 1.45, "bear", "L", 4, [0.0, 0.36, -0.11])
 BL += [["M4.t0+0.5", "rest", 0.4]]
 # M4: his own plate comes back
-PR += [["M4.t0+1.2", "rest"], ["M4.t0+1.55", "prop:staff_plate", 0.3], ["M4.t0+1.65", "prop:staff_plate"],
-       ["M4.t0+2.35", {"carry": "staff_plate", "pos": SP_BACK, "rot": [0, 0, 0]}, 0.65], ["M4.t0+2.5", "prop:staff_plate"], ["M4.t0+2.95", "rest", 0.4]]
-props_ev["staff_plate"] += [["M4.t0+1.6", "grab", "patrick.R", {"snap": 0.05}], ["M4.t0+2.42", "release", {"place": {"pos": SP_BACK, "yaw": 0}, "dur": 0.06}]]
+PR += [["M4.t0+1.65", "rest"], ["M4.t0+2.0", "prop:staff_plate", 0.3], ["M4.t0+2.1", "prop:staff_plate"],
+       ["M4.t0+2.8", {"carry": "staff_plate", "pos": SP_BACK, "rot": [0, 0, 0]}, 0.65], ["M4.t0+2.95", "prop:staff_plate"], ["M4.t0+3.4", "rest", 0.4]]
+props_ev["staff_plate"] += [["M4.t0+2.05", "grab", "patrick.R", {"snap": 0.05}], ["M4.t0+2.87", "release", {"place": {"pos": SP_BACK, "yaw": 0}, "dur": 0.06}]]
 # ending: side by side on the customer side
 RL, RR = {"world": [-0.62, -0.28, 1.115]}, {"world": [-0.3, -0.27, 1.115]}
 PL += [[CUT, "rest"], [CUT, RL, 0.0]]
@@ -368,11 +366,11 @@ sound = {
         [0.05, "plate_lift", -31, -0.05],
         *[[f"{m['id']}.t0", "buzz", -24, -0.35] for m in MANAGER],
         *[[f"{m['id']}.t0+0.12", "notify", -27, -0.35] for m in MANAGER],
-        ["M1.t0+1.05", "plate_slide", -29, -0.2], ["M1.t0+1.82", "plate_set", -26, -0.3],
-        ["M2.t0+1.3", "jacket_rustle", -36, -0.05], ["L08.start+0.1", "jacket_rustle", -36, -0.05],
+        ["M1.t0+1.9", "plate_slide", -31, -0.2], ["M1.t0+2.57", "plate_set", -29, -0.3],
+        ["M2.t0+1.95", "jacket_rustle", -36, -0.05], ["L08.start+0.1", "jacket_rustle", -36, -0.05],
         ["L09.start+0.3", "plate_slide", -28, 0.1], ["L09.start+1.05", "plate_set", -27, 0.0],
-        [round(AT["L12"] + 0.45, 2), "spoon_pick", -35, -0.05], [round(AT["L12"] + 1.35, 2), "spoon_pick", -35, 0.1],
-        ["M4.t0+1.65", "plate_slide", -29, -0.2], ["M4.t0+2.4", "plate_set", -27, -0.1],
+        [round(AT["L12"] + 0.85, 2), "spoon_pick", -35, -0.05], [round(AT["L12"] + 1.45, 2), "spoon_pick", -35, 0.1],
+        ["M4.t0+2.1", "plate_slide", -30, -0.2], ["M4.t0+2.84", "plate_set", -29, -0.1],
         [round(AT["L14"] + 1.45, 2), "spoon_pick", -35, -0.1],
         *[[c, "chew", -33, -0.05] for c in CHEWS if c < DUR - 0.5],
         *[[h, "pat", -25, -0.1] for h in PAT_HITS if h < DUR - 0.3],
@@ -386,10 +384,8 @@ script["verify"]["keymoments"] = KEY
 
 SHOT_NOTE = [
     "跨吧台廣角：開場大字；派崔克端著員工餐，黑熊先生坐在吧台前",
-    "派崔克中景：端著他的聖誕晚餐",
     "收銀機螢幕：NO STAFF MEAL TONIGHT.",
-    "派崔克把餐盤交回收銀機旁",
-    "派崔克特寫：It is Christmas.",
+    "派崔克把餐盤交回收銀機旁：It is Christmas.",
     "收銀機螢幕：YOUR TAIL STORES FAT.",
     "派崔克轉身看自己抬起的尾巴＋右上方 2D 線稿",
     "尾巴近景＋線稿：左右擺動，示範穩定作用",
