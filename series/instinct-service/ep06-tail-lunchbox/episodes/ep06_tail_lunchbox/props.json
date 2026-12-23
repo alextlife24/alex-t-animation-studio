@@ -1,0 +1,601 @@
+{
+ "_doc": "EP06 additions layered over series/set_forest_bar.json by src/blender/main.py. Same bar, holiday decor and SECURITY badge as EP04/EP05. New: Patrick's staff plate and Mr. Bear's plate (Christmas dinner), loose bites, and a big wrapped present Patrick stands on beside Mr. Bear at the end.",
+ "extras": {
+  "entrance": {
+   "wall_y": -3.6,
+   "door": [
+    1.95,
+    2.85,
+    2.3
+   ],
+   "skip_tables": [
+    1
+   ],
+   "tree": [
+    1.1,
+    -3.2
+   ],
+   "host_stand": [
+    0.75,
+    -2.45,
+    -15
+   ],
+   "key_pos": [
+    1.9,
+    -1.6,
+    3.05
+   ],
+   "key_rot": [
+    -22,
+    0,
+    0
+   ],
+   "key_energy": 120
+  },
+  "guests": [
+   {
+    "id": "g1",
+    "kind": "rabbit",
+    "outfit": "#7a1f2a",
+    "hat": "santa",
+    "scale": 0.95,
+    "pos": [
+     1.35,
+     -2.75,
+     0.3705
+    ],
+    "yaw": 25,
+    "drink": "#d9c26a"
+   },
+   {
+    "id": "g2",
+    "kind": "fox",
+    "outfit": "#1f4f3a",
+    "hat": "cone",
+    "scale": 1.05,
+    "pos": [
+     1.85,
+     -2.9,
+     0.40950000000000003
+    ],
+    "yaw": -20,
+    "scarf": "#e8e2d6"
+   },
+   {
+    "id": "g3",
+    "kind": "deer",
+    "outfit": "#c9a45a",
+    "hat": null,
+    "scale": 1.12,
+    "pos": [
+     0.6,
+     -2.95,
+     0.4368000000000001
+    ],
+    "yaw": 10,
+    "drink": "#e0c46c"
+   }
+  ],
+  "supper": {
+   "bites": 6,
+   "gift": [
+    -0.5,
+    -0.78,
+    0.66,
+    0.62
+   ]
+  },
+  "attach": {
+   "badge_security": {
+    "parent": "patrick.body",
+    "pos": [
+     -0.1,
+     0.198,
+     0.35
+    ],
+    "rot": [
+     -10,
+     0,
+     -14
+    ]
+   },
+   "bite0": {
+    "parent": "prop:bear_plate",
+    "pos": [
+     -0.02,
+     0.085,
+     0.024
+    ],
+    "rot": [
+     0,
+     0,
+     0
+    ]
+   },
+   "bite1": {
+    "parent": "prop:bear_plate",
+    "pos": [
+     -0.02,
+     -0.062,
+     0.024
+    ],
+    "rot": [
+     0,
+     0,
+     40
+    ]
+   },
+   "bite2": {
+    "parent": "prop:bear_plate",
+    "pos": [
+     0.005,
+     -0.03,
+     0.03
+    ],
+    "rot": [
+     0,
+     0,
+     80
+    ]
+   },
+   "bite3": {
+    "parent": "prop:staff_plate",
+    "pos": [
+     -0.045,
+     -0.04,
+     0.024
+    ],
+    "rot": [
+     0,
+     0,
+     120
+    ]
+   },
+   "bite4": {
+    "parent": "prop:staff_plate",
+    "pos": [
+     0.0,
+     -0.05,
+     0.024
+    ],
+    "rot": [
+     0,
+     0,
+     160
+    ]
+   },
+   "bite5": {
+    "parent": "prop:bear_plate",
+    "pos": [
+     0.02,
+     -0.07,
+     0.024
+    ],
+    "rot": [
+     0,
+     0,
+     200
+    ]
+   }
+  }
+ },
+ "props": {
+  "glass": {
+   "pos": [
+    -1.3,
+    0.12,
+    1.08
+   ],
+   "yaw": 0
+  },
+  "uvlamp": {
+   "pos": [
+    -1.62,
+    0.16,
+    1.08
+   ],
+   "yaw": -40
+  },
+  "sign": {
+   "pos": [
+    0.0,
+    0.0,
+    -5.0
+   ],
+   "yaw": 0
+  },
+  "shades": {
+   "pos": [
+    0.0,
+    0.0,
+    -5.0
+   ],
+   "yaw": 0
+  },
+  "serve_tray": {
+   "pos": [
+    0.0,
+    0.0,
+    -5.0
+   ],
+   "yaw": 0
+  },
+  "badge": {
+   "pos": [
+    0.0,
+    0.0,
+    -5.0
+   ],
+   "yaw": 0
+  },
+  "staff_plate": {
+   "pos": [
+    -0.2,
+    0.27,
+    1.25
+   ],
+   "yaw": 0
+  },
+  "bear_plate": {
+   "pos": [
+    0.28,
+    -0.14,
+    1.08
+   ],
+   "yaw": 0
+  }
+ },
+ "grips": {
+  "staff_plate": {
+   "pos": [
+    -0.075,
+    0.055,
+    0.002
+   ],
+   "rot": [
+    0,
+    0,
+    180
+   ]
+  },
+  "staff_plate@L": {
+   "pos": [
+    0.08,
+    0.055,
+    0.002
+   ],
+   "rot": [
+    0,
+    0,
+    180
+   ]
+  },
+  "bear_plate": {
+   "pos": [
+    -0.06,
+    -0.12,
+    0.01
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ]
+  },
+  "bite0": {
+   "pos": [
+    0.0,
+    0.0,
+    0.006
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ]
+  },
+  "bite1": {
+   "pos": [
+    0.0,
+    0.0,
+    0.006
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ]
+  },
+  "bite2": {
+   "pos": [
+    0.0,
+    0.0,
+    0.006
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ]
+  },
+  "bite3": {
+   "pos": [
+    0.0,
+    0.0,
+    0.006
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ]
+  },
+  "bite4": {
+   "pos": [
+    0.0,
+    0.0,
+    0.006
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ]
+  },
+  "bite5": {
+   "pos": [
+    0.0,
+    0.0,
+    0.006
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "cameras": {
+  "OPEN6": {
+   "pos": [
+    1.55,
+    -0.1,
+    1.9
+   ],
+   "look": [
+    0.05,
+    -0.02,
+    1.56
+   ],
+   "lens": 24,
+   "focus": [
+    0.0,
+    0.1,
+    1.3
+   ],
+   "fstop": 5.6
+  },
+  "PAT_MS6": {
+   "pos": [
+    -0.5,
+    -1.05,
+    1.62
+   ],
+   "look": [
+    -0.2,
+    0.5,
+    1.36
+   ],
+   "lens": 34,
+   "focus": "patrick_head",
+   "fstop": 3.2
+  },
+  "PAT_HOOK6": {
+   "pos": [
+    -0.5,
+    -1.05,
+    1.5
+   ],
+   "look": [
+    -0.2,
+    0.5,
+    1.52
+   ],
+   "lens": 32,
+   "focus": "patrick_head",
+   "fstop": 3.2
+  },
+  "TAKE6": {
+   "pos": [
+    -0.66,
+    -0.62,
+    1.72
+   ],
+   "look": [
+    -0.34,
+    0.42,
+    1.21
+   ],
+   "lens": 28,
+   "focus": "patrick_head",
+   "fstop": 4.0
+  },
+  "PAT_CU6": {
+   "pos": [
+    -0.6,
+    -0.45,
+    1.68
+   ],
+   "look": [
+    -0.14,
+    0.62,
+    1.58
+   ],
+   "lens": 36,
+   "focus": "patrick_head",
+   "fstop": 2.6
+  },
+  "TAIL6": {
+   "pos": [
+    0.02,
+    -0.3,
+    1.95
+   ],
+   "look": [
+    -0.09,
+    0.68,
+    1.3
+   ],
+   "lens": 22,
+   "focus": "patrick_head",
+   "fstop": 4.0
+  },
+  "TAIL6B": {
+   "pos": [
+    0.42,
+    -0.2,
+    1.9
+   ],
+   "look": [
+    -0.09,
+    0.72,
+    1.3
+   ],
+   "lens": 22,
+   "focus": "patrick_head",
+   "fstop": 4.0
+  },
+  "BEAR_CU6": {
+   "pos": [
+    0.0,
+    0.42,
+    1.76
+   ],
+   "look": [
+    0.32,
+    -0.74,
+    1.86
+   ],
+   "lens": 32,
+   "focus": "bear_head",
+   "fstop": 2.6
+  },
+  "PUSH6": {
+   "pos": [
+    -0.92,
+    0.52,
+    1.76
+   ],
+   "look": [
+    0.0,
+    -0.34,
+    1.42
+   ],
+   "lens": 24,
+   "focus": [
+    0.1,
+    -0.3,
+    1.5
+   ],
+   "fstop": 4.5
+  },
+  "PAT_FR6": {
+   "pos": [
+    -0.44,
+    -0.32,
+    1.6
+   ],
+   "look": [
+    -0.09,
+    0.62,
+    1.48
+   ],
+   "lens": 28,
+   "focus": "patrick_head",
+   "fstop": 2.8
+  },
+  "SHARE6": {
+   "pos": [
+    1.45,
+    0.2,
+    1.78
+   ],
+   "look": [
+    0.0,
+    0.14,
+    1.4
+   ],
+   "lens": 25,
+   "focus": [
+    0.0,
+    0.1,
+    1.3
+   ],
+   "fstop": 5.0
+  },
+  "BACK6": {
+   "pos": [
+    -0.35,
+    -0.85,
+    1.6
+   ],
+   "look": [
+    -0.24,
+    0.5,
+    1.2
+   ],
+   "lens": 30,
+   "focus": "patrick_head",
+   "fstop": 3.2
+  },
+  "TWO6": {
+   "pos": [
+    -0.12,
+    1.08,
+    1.68
+   ],
+   "look": [
+    -0.08,
+    -0.7,
+    1.52
+   ],
+   "lens": 25,
+   "focus": "patrick_head",
+   "fstop": 5.0
+  },
+  "REAR6": {
+   "pos": [
+    -1.2,
+    -1.95,
+    1.12
+   ],
+   "look": [
+    -0.34,
+    -0.7,
+    1.02
+   ],
+   "lens": 27,
+   "focus": [
+    -0.45,
+    -0.9,
+    1.0
+   ],
+   "fstop": 5.0
+  },
+  "END6": {
+   "pos": [
+    -0.14,
+    0.72,
+    1.6
+   ],
+   "look": [
+    -0.17,
+    -0.7,
+    1.8
+   ],
+   "lens": 20,
+   "focus": "patrick_head",
+   "fstop": 4.0
+  }
+ }
+}
