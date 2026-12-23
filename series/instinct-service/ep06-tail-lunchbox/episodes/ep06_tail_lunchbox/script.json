@@ -1,0 +1,405 @@
+{
+ "episode": 6,
+ "title": {
+  "en": "His Tail Is a Lunchbox",
+  "zh": "他的尾巴是便當盒"
+ },
+ "duration_s": 43.8,
+ "trait": {
+  "subject": "platypus",
+  "facts": [
+   "The platypus uses its broad, flat tail to store fat reserves (Australian Museum, Platypus, https://australian.museum/learn/animals/mammals/platypus/; San Diego Zoo, Platypus, https://animals.sandiegozoo.org/animals/platypus).",
+   "The fat is there for when food is scarce (Queensland Government, Platypus, https://www.qld.gov.au/environment/plants-animals/animals/discovering-wildlife/platypus).",
+   "The tail also works as a stabilizer while swimming (San Diego Zoo, Queensland Government). The pages give the rudder role to the hind feet, so the episode says 'steadies' and never calls the tail a rudder."
+  ],
+  "rules": [
+   "The joke is the manager's logic (stored fat = already fed), not wrong biology: reserves are not a meal.",
+   "Never say or show the tail as food, and never say Patrick can live off it instead of eating.",
+   "Patrick still wears the SECURITY badge from EP04.",
+   "Only two speaking characters; the manager is text on the register screen only (no voice, no face)."
+  ]
+ },
+ "beats": [
+  {
+   "id": "B1",
+   "t": [
+    0,
+    3.31
+   ],
+   "name": "Cold open: the staff meal"
+  },
+  {
+   "id": "B2",
+   "t": [
+    3.31,
+    7.45
+   ],
+   "name": "Meal cancelled"
+  },
+  {
+   "id": "B3",
+   "t": [
+    7.45,
+    17.34
+   ],
+   "name": "Biology"
+  },
+  {
+   "id": "B4",
+   "t": [
+    17.34,
+    23.889999999999997
+   ],
+   "name": "Protest"
+  },
+  {
+   "id": "B5",
+   "t": [
+    23.889999999999997,
+    31.61
+   ],
+   "name": "Mr. Bear shares"
+  },
+  {
+   "id": "B6",
+   "t": [
+    31.61,
+    35.82
+   ],
+   "name": "Half a step back"
+  },
+  {
+   "id": "B7",
+   "t": [
+    35.82,
+    43.8
+   ],
+   "name": "Ending"
+  }
+ ],
+ "lines": [
+  {
+   "id": "L01",
+   "beat": "B1",
+   "who": "bear",
+   "at": 0.3,
+   "en": "Staff meal?",
+   "zh": "員工餐？"
+  },
+  {
+   "id": "L02",
+   "beat": "B1",
+   "who": "patrick",
+   "at": 1.76,
+   "en": "Christmas dinner.",
+   "zh": "聖誕晚餐。"
+  },
+  {
+   "id": "L03",
+   "beat": "B2",
+   "who": "patrick",
+   "at": 5.77,
+   "en": "It is Christmas.",
+   "zh": "今天是聖誕節。"
+  },
+  {
+   "id": "L04",
+   "beat": "B3",
+   "who": "patrick",
+   "at": 10.51,
+   "en": "That is for emergencies.",
+   "zh": "那是應急用的。"
+  },
+  {
+   "id": "L05",
+   "beat": "B3",
+   "who": "patrick",
+   "at": 12.96,
+   "en": "It also steadies me in water.",
+   "zh": "游泳時也靠它穩定。"
+  },
+  {
+   "id": "L06",
+   "beat": "B3",
+   "who": "bear",
+   "at": 15.66,
+   "en": "Built-in lunchbox.",
+   "zh": "內建便當盒。"
+  },
+  {
+   "id": "L07",
+   "beat": "B4",
+   "who": "patrick",
+   "at": 17.44,
+   "en": "Savings are not dinner.",
+   "zh": "存款不是晚餐。"
+  },
+  {
+   "id": "L08",
+   "beat": "B4",
+   "who": "patrick",
+   "at": 22.0,
+   "en": "I have three jobs.",
+   "zh": "我有三份工作。"
+  },
+  {
+   "id": "L09",
+   "beat": "B5",
+   "who": "bear",
+   "at": 23.99,
+   "en": "Share mine.",
+   "zh": "分我的。"
+  },
+  {
+   "id": "L10",
+   "beat": "B5",
+   "who": "patrick",
+   "at": 25.39,
+   "en": "You are a customer.",
+   "zh": "你是客人。"
+  },
+  {
+   "id": "L11",
+   "beat": "B5",
+   "who": "bear",
+   "at": 27.34,
+   "en": "Tonight, family.",
+   "zh": "今晚，是家人。"
+  },
+  {
+   "id": "L12",
+   "beat": "B5",
+   "who": "bear",
+   "at": 28.94,
+   "en": "Eat. Before it gets cold.",
+   "zh": "吃吧。趁熱。",
+   "one_take": {
+    "cut": [
+     0.15,
+     0.5
+    ],
+    "pause": 0.25,
+    "dur": 2.54
+   }
+  },
+  {
+   "id": "L13",
+   "beat": "B6",
+   "who": "patrick",
+   "at": 34.62,
+   "en": "Generous.",
+   "zh": "真大方。"
+  },
+  {
+   "id": "L14",
+   "beat": "B7",
+   "who": "patrick",
+   "at": 35.92,
+   "en": "Merry Christmas.",
+   "zh": "聖誕快樂。"
+  },
+  {
+   "id": "L15",
+   "beat": "B7",
+   "who": "bear",
+   "at": 37.74,
+   "en": "Merry Christmas, Patrick.",
+   "zh": "聖誕快樂，派崔克。"
+  },
+  {
+   "id": "L16",
+   "beat": "B7",
+   "who": "patrick",
+   "at": 39.89,
+   "en": "Still no raise.",
+   "zh": "還是沒加薪。"
+  }
+ ],
+ "manager": [
+  {
+   "id": "M1",
+   "t": [
+    3.41,
+    5.51
+   ],
+   "zh": "經理：派崔克。\\N今晚沒有員工餐。"
+  },
+  {
+   "id": "M2",
+   "t": [
+    7.55,
+    10.25
+   ],
+   "zh": "經理：你的尾巴存了脂肪。\\N你自備晚餐。"
+  },
+  {
+   "id": "M3",
+   "t": [
+    19.64,
+    21.74
+   ],
+   "zh": "經理：沒錯。存款更好。"
+  },
+  {
+   "id": "M4",
+   "t": [
+    31.71,
+    34.36
+   ],
+   "zh": "經理：好吧。一盤。\\N為了士氣。"
+  }
+ ],
+ "screens": [
+  {
+   "id": "idle",
+   "kind": "idle",
+   "en": "BAR · CHRISTMAS EVE\nSTAFF MEAL",
+   "item": "1 ×  Christmas dinner",
+   "zh": ""
+  },
+  {
+   "id": "nomeal",
+   "kind": "message",
+   "en": "PATRICK. NO STAFF\nMEAL TONIGHT.",
+   "zh": "派崔克。今晚沒有員工餐。"
+  },
+  {
+   "id": "fat",
+   "kind": "message",
+   "en": "YOUR TAIL STORES FAT.\nYOU BROUGHT DINNER.",
+   "zh": "你的尾巴存了脂肪。你自備晚餐。"
+  },
+  {
+   "id": "savings",
+   "kind": "message",
+   "en": "CORRECT.\nSAVINGS ARE BETTER.",
+   "zh": "沒錯。存款更好。"
+  },
+  {
+   "id": "fine",
+   "kind": "message",
+   "en": "FINE. ONE PLATE.\nFOR MORALE.",
+   "zh": "好吧。一盤。為了士氣。"
+  }
+ ],
+ "cards": [],
+ "hook": {
+  "t": [
+   0.0,
+   2.6
+  ],
+  "y": 130,
+  "en": [
+   "HIS TAIL IS",
+   "A LUNCHBOX."
+  ],
+  "zh": "他的尾巴是便當盒"
+ },
+ "overlays": [
+  {
+   "id": "tail",
+   "kind": "tail_diagram",
+   "t": [
+    9.55,
+    15.41
+   ],
+   "box": [
+    548,
+    290,
+    500,
+    640
+   ],
+   "title": "鴨嘴獸的尾巴",
+   "fat": "脂肪儲備",
+   "stab": "游泳時的穩定器",
+   "l1": "寬扁的尾巴用來儲存脂肪",
+   "l2": "游泳時也幫忙穩定身體",
+   "l3": "有脂肪儲備，不等於吃飽了"
+  }
+ ],
+ "end_title": {
+  "t": [
+   41.55,
+   43.8
+  ],
+  "y": 250
+ },
+ "end_lines": [
+  {
+   "text": "INSTINCT SERVICE  EP.06",
+   "font": "ui_latin_file",
+   "size": 58,
+   "color": [
+    201,
+    164,
+    90
+   ],
+   "stroke": 3
+  },
+  {
+   "text": "HIS TAIL IS A LUNCHBOX",
+   "font": "ui_latin_file",
+   "size": 84,
+   "color": [
+    246,
+    240,
+    228
+   ],
+   "stroke": 4,
+   "gap": 10
+  },
+  {
+   "text": "鴨嘴獸的尾巴儲存脂肪",
+   "font": "ui_cjk_file",
+   "size": 64,
+   "color": [
+    255,
+    255,
+    255
+   ],
+   "stroke": 4
+  },
+  {
+   "text": "但存款不是晚餐",
+   "font": "ui_cjk_file",
+   "size": 64,
+   "color": [
+    255,
+    255,
+    255
+   ],
+   "stroke": 4
+  }
+ ],
+ "party": true,
+ "clock": "21:47",
+ "verify": {
+  "keymoments": [
+   0.0,
+   0.5,
+   0.9,
+   1.5,
+   2.4,
+   4.0,
+   6.4,
+   8.2,
+   11.1,
+   13.6,
+   16.3,
+   18.0,
+   20.2,
+   22.6,
+   24.6,
+   26.0,
+   27.9,
+   29.5,
+   32.3,
+   35.2,
+   36.5,
+   38.3,
+   40.5,
+   42.5,
+   43.6
+  ]
+ }
+}

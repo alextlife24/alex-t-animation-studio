@@ -1,0 +1,138 @@
+{
+ "_doc": "[start, camera preset (series/set_forest_bar.json + episodes/ep06_tail_lunchbox/props.json), options]. Times may be line/manager anchors. Same grammar as EP01-EP05.",
+ "shots": [
+  [
+   0.0,
+   "OPEN6",
+   {
+    "push": 0.05
+   }
+  ],
+  [
+   "M1.t0-0.1",
+   "SCREEN",
+   {
+    "push": 0.06
+   }
+  ],
+  [
+   "M1.t0+1.95",
+   "TAKE6",
+   {
+    "push": 0.04
+   }
+  ],
+  [
+   "M2.t0-0.1",
+   "SCREEN",
+   {
+    "push": 0.06
+   }
+  ],
+  [
+   "M2.t0+1.95",
+   "TAIL6",
+   {
+    "push": 0.04
+   }
+  ],
+  [
+   "L05.start-0.15",
+   "TAIL6B",
+   {
+    "push": 0.04
+   }
+  ],
+  [
+   "L05.end+0.03",
+   "BEAR_CU6",
+   {
+    "push": 0.04
+   }
+  ],
+  [
+   "L07.start",
+   "PAT_CU6",
+   {
+    "push": 0.04
+   }
+  ],
+  [
+   "M3.t0-0.1",
+   "SCREEN",
+   {
+    "push": 0.06
+   }
+  ],
+  [
+   "L08.start-0.42",
+   "PAT_MS6",
+   {
+    "push": 0.05
+   }
+  ],
+  [
+   "L09.start-0.38",
+   "PUSH6",
+   {
+    "push": 0.05
+   }
+  ],
+  [
+   "L10.start+0.25",
+   "PAT_FR6",
+   {
+    "push": 0.04
+   }
+  ],
+  [
+   "L11.start+0.32",
+   "BEAR_CU6",
+   {
+    "push": 0.05
+   }
+  ],
+  [
+   "L12.start+0.73",
+   "SHARE6",
+   {
+    "push": 0.05
+   }
+  ],
+  [
+   "M4.t0-0.02",
+   "SCREEN",
+   {
+    "push": 0.06
+   }
+  ],
+  [
+   "M4.t0+2.02",
+   "BACK6",
+   {
+    "push": 0.04
+   }
+  ],
+  [
+   "L14.start-0.1",
+   "TWO6",
+   {
+    "push": 0.03
+   }
+  ],
+  [
+   "L15.start+0.1",
+   "REAR6",
+   {
+    "push": 0.05
+   }
+  ],
+  [
+   "L16.start",
+   "END6",
+   {
+    "push": 0.03
+   }
+  ]
+ ]
+}

@@ -21,6 +21,7 @@ series/
 | EP.03 | 沒有胃，還要試吃？｜The Taster With No Stomach | 57.5 秒，1080×1920、30 fps（Blender） | [ep03-no-stomach](series/instinct-service/ep03-no-stomach/) | [Release](https://github.com/alextlife24/alex-t-animation-studio/releases/tag/instinct-service-ep03-v1.0.0) |
 | EP.04 | 腳踝有毒，錄取了｜The Venomous Bouncer | 42 秒，1080×1920、30 fps（Blender） | [ep04-venomous-bouncer](series/instinct-service/ep04-venomous-bouncer/) | [Release](https://github.com/alextlife24/alex-t-animation-studio/releases/tag/instinct-service-ep04-v1.0.0) |
 | EP.05 | 沒有牙齒，還是升職了｜The Toothless Food Critic | 41 秒，1080×1920、30 fps（Blender） | [ep05-toothless-critic](series/instinct-service/ep05-toothless-critic/) | [Release](https://github.com/alextlife24/alex-t-animation-studio/releases/tag/instinct-service-ep05-v1.0.0) |
+| EP.06 | 他的尾巴是便當盒｜His Tail Is a Lunchbox | 44 秒，1080×1920、30 fps（Blender） | [ep06-tail-lunchbox](series/instinct-service/ep06-tail-lunchbox/) | [Release](https://github.com/alextlife24/alex-t-animation-studio/releases/tag/instinct-service-ep06-v1.0.0) |
 
 ## 規則
 
