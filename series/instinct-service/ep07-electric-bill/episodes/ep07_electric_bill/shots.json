@@ -1,0 +1,124 @@
+{
+ "_doc": "[start, camera preset (series/set_forest_bar.json + episodes/ep07_electric_bill/props.json), options]. Times may be line/manager anchors. Same grammar as EP01-EP06.",
+ "shots": [
+  [
+   0.0,
+   "OPEN7",
+   {
+    "push": 0.06
+   }
+  ],
+  [
+   "M1.t0-0.1",
+   "SCREEN",
+   {
+    "push": 0.06
+   }
+  ],
+  [
+   "M1.t1+0.06",
+   "PAT_CU7",
+   {
+    "push": 0.04
+   }
+  ],
+  [
+   "L04.start-0.18",
+   "BEAR_CU7",
+   {
+    "push": 0.04
+   }
+  ],
+  [
+   "L05.start+0.63",
+   "SCAN7",
+   {
+    "push": 0.05
+   }
+  ],
+  [
+   "L06.start-0.42",
+   "WATER7",
+   {
+    "push": 0.06
+   }
+  ],
+  [
+   "L07.start-0.3",
+   "DARK7",
+   {
+    "push": 0.05
+   }
+  ],
+  [
+   "L08.start",
+   "BEAR_CU7",
+   {
+    "push": 0.05
+   }
+  ],
+  [
+   "M2.t0-0.06",
+   "SCREEN",
+   {
+    "push": 0.06
+   }
+  ],
+  [
+   "M2.t1+0.08",
+   "PAT_MS7",
+   {
+    "push": 0.05
+   }
+  ],
+  [
+   "L09.end-0.2",
+   "CATCH7",
+   {
+    "push": 0.05
+   }
+  ],
+  [
+   "L11.start-0.2",
+   "PAT_FR7",
+   {
+    "push": 0.04
+   }
+  ],
+  [
+   "M3.t0-0.06",
+   "SCREEN",
+   {
+    "push": 0.06
+   }
+  ],
+  [
+   "M4.t0-0.1",
+   "SCREEN7B",
+   {
+    "push": 0.05
+   }
+  ],
+  [
+   "M4.t1+0.06",
+   "PAT_ECU7",
+   {
+    "push": 0.04
+   }
+  ],
+  [
+   "L13.start+0.42",
+   "PUSH7",
+   {
+    "push": 0.04
+   }
+  ],
+  [
+   "L14.start+0.3",
+   "END7",
+   {
+    "push": 0.03
+   }
+  ]
+ ]
+}

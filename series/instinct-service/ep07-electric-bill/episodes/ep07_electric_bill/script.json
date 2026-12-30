@@ -1,0 +1,388 @@
+{
+ "episode": 7,
+ "title": {
+  "en": "His Bill Finds Dinner in the Dark",
+  "zh": "他的嘴喙能在黑暗中找到晚餐"
+ },
+ "duration_s": 41.5,
+ "trait": {
+  "subject": "platypus",
+  "facts": [
+   "Underwater the platypus closes its eyes, ears and nostrils; the bill carries electroreceptors and pressure receptors (Australian Museum, https://australian.museum/learn/animals/mammals/platypus/).",
+   "About 40 000 electroreceptors sit in rows along the soft bill; a shrimp's muscle contraction makes an electrical pulse the bill picks up; the platypus sweeps its bill from side to side; mechanoreceptors sense touch and pressure (University of Western Australia SPICE fact sheet, https://www.uwa.edu.au/study/-/media/faculties/science/docs/platypus-electroreception.pdf).",
+   "It hunts like this in murky or dark water (McGill Office for Science and Society, https://www.mcgill.ca/oss/node/6938).",
+   "American Museum of Natural History, https://www.amnh.org/explore/news-blogs/platypus-electroreception-hunting (given in the brief)."
+  ],
+  "rules": [
+   "The joke is the manager's logic (senses electricity = metal detector / lost and found / Wi-Fi), not wrong biology; Patrick denies each one.",
+   "Electroreception is a sense: the bill never emits, charges, shocks or glows.",
+   "It finds the live shrimp by the weak field of its muscles; it never finds the spoon.",
+   "Eyes are closed whenever the bill is in the water, and he never speaks while it is.",
+   "Patrick still wears the SECURITY badge from EP04.",
+   "Only two speaking characters; the manager is text on the register screen only (no voice, no face)."
+  ]
+ },
+ "beats": [
+  {
+   "id": "B1",
+   "t": [
+    0,
+    3.2399999999999998
+   ],
+   "name": "Cold open: the shrimp escaped"
+  },
+  {
+   "id": "B2",
+   "t": [
+    3.2399999999999998,
+    9.17
+   ],
+   "name": "Open your eyes"
+  },
+  {
+   "id": "B3",
+   "t": [
+    9.17,
+    18.06
+   ],
+   "name": "Biology"
+  },
+  {
+   "id": "B4",
+   "t": [
+    18.06,
+    23.52
+   ],
+   "name": "Lost and found"
+  },
+  {
+   "id": "B5",
+   "t": [
+    23.52,
+    28.61
+   ],
+   "name": "Catch, and a new request"
+  },
+  {
+   "id": "B6",
+   "t": [
+    28.61,
+    35.089999999999996
+   ],
+   "name": "The spoon retires"
+  },
+  {
+   "id": "B7",
+   "t": [
+    35.089999999999996,
+    41.5
+   ],
+   "name": "Ending"
+  }
+ ],
+ "lines": [
+  {
+   "id": "L01",
+   "beat": "B1",
+   "who": "bear",
+   "at": 0.3,
+   "en": "The shrimp escaped.",
+   "zh": "蝦子逃走了。"
+  },
+  {
+   "id": "L02",
+   "beat": "B1",
+   "who": "patrick",
+   "at": 2.1,
+   "en": "I know.",
+   "zh": "我知道。"
+  },
+  {
+   "id": "L03",
+   "beat": "B2",
+   "who": "patrick",
+   "at": 5.8,
+   "en": "They close underwater.",
+   "zh": "在水裡會自己閉上。",
+   "pitch_adjust": 0.9
+  },
+  {
+   "id": "L04",
+   "beat": "B2",
+   "who": "bear",
+   "at": 8.06,
+   "en": "Then how—",
+   "zh": "那你怎麼——"
+  },
+  {
+   "id": "L05",
+   "beat": "B3",
+   "who": "patrick",
+   "at": 9.27,
+   "en": "My bill feels tiny electric fields.",
+   "zh": "我的嘴喙能感覺微弱電場。"
+  },
+  {
+   "id": "L06",
+   "beat": "B3",
+   "who": "patrick",
+   "at": 12.52,
+   "en": "From living prey.",
+   "zh": "來自活的獵物。"
+  },
+  {
+   "id": "L07",
+   "beat": "B3",
+   "who": "patrick",
+   "at": 14.4,
+   "en": "Even in the dark.",
+   "zh": "就算一片漆黑。"
+  },
+  {
+   "id": "L08",
+   "beat": "B3",
+   "who": "bear",
+   "at": 16.1,
+   "en": "Like a metal detector.",
+   "zh": "像金屬探測器。"
+  },
+  {
+   "id": "L09",
+   "beat": "B4",
+   "who": "patrick",
+   "at": 20.97,
+   "en": "That is not how this works.",
+   "zh": "不是這樣運作的。"
+  },
+  {
+   "id": "L10",
+   "beat": "B5",
+   "who": "bear",
+   "at": 23.62,
+   "en": "Found it. Now find my spoon.",
+   "zh": "找到了。那幫我找湯匙。",
+   "sentence_pause": 0.3
+  },
+  {
+   "id": "L11",
+   "beat": "B5",
+   "who": "patrick",
+   "at": 26.72,
+   "en": "It has no heartbeat.",
+   "zh": "它沒有心跳。"
+  },
+  {
+   "id": "L12",
+   "beat": "B6",
+   "who": "patrick",
+   "at": 33.68,
+   "en": "Unlike me.",
+   "zh": "不像我。"
+  },
+  {
+   "id": "L13",
+   "beat": "B7",
+   "who": "patrick",
+   "at": 35.19,
+   "en": "I am not Wi-Fi.",
+   "zh": "我不是 Wi-Fi。"
+  },
+  {
+   "id": "L14",
+   "beat": "B7",
+   "who": "patrick",
+   "at": 37.34,
+   "en": "Still no raise.",
+   "zh": "還是沒加薪。"
+  }
+ ],
+ "manager": [
+  {
+   "id": "M1",
+   "t": [
+    3.34,
+    5.54
+   ],
+   "zh": "經理：派崔克。\\N睜開眼睛。"
+  },
+  {
+   "id": "M2",
+   "t": [
+    18.16,
+    20.71
+   ],
+   "zh": "經理：太好了。\\N失物招領部。"
+  },
+  {
+   "id": "M3",
+   "t": [
+    28.71,
+    31.11
+   ],
+   "zh": "經理：那湯匙不是遺失。"
+  },
+  {
+   "id": "M4",
+   "t": [
+    31.37,
+    33.41
+   ],
+   "zh": "經理：它退休了。"
+  }
+ ],
+ "screens": [
+  {
+   "id": "idle",
+   "kind": "idle",
+   "en": "BAR · SEAT 2\nVERY FRESH",
+   "item": "1 ×  Shrimp (escaped)",
+   "zh": ""
+  },
+  {
+   "id": "eyes",
+   "kind": "message",
+   "en": "PATRICK.\nOPEN YOUR EYES.",
+   "zh": "派崔克。睜開眼睛。"
+  },
+  {
+   "id": "lost",
+   "kind": "message",
+   "en": "PERFECT. LOST AND\nFOUND DEPARTMENT.",
+   "zh": "太好了。失物招領部。"
+  },
+  {
+   "id": "notlost",
+   "kind": "message",
+   "en": "THEN THE SPOON\nIS NOT LOST.",
+   "zh": "那湯匙不是遺失。"
+  },
+  {
+   "id": "retired",
+   "kind": "message",
+   "en": "IT IS RETIRED.",
+   "zh": "它退休了。"
+  }
+ ],
+ "cards": [],
+ "hook": {
+  "t": [
+   0.0,
+   2.7
+  ],
+  "y": 130,
+  "en": [
+   "HIS BILL FINDS",
+   "DINNER IN THE DARK."
+  ],
+  "zh": "他的嘴喙能在黑暗中找到晚餐"
+ },
+ "overlays": [
+  {
+   "id": "bill",
+   "kind": "bill_diagram",
+   "t": [
+    9.72,
+    14.08
+   ],
+   "box": [
+    548,
+    290,
+    500,
+    640
+   ],
+   "title": "鴨嘴獸的嘴喙",
+   "rec": "電感受器・約四萬個",
+   "prey": "活蝦",
+   "l1": "活蝦肌肉收縮，產生微弱電場",
+   "l2": "嘴喙左右掃動，找出方向",
+   "l3": "只會接收，不會放電"
+  }
+ ],
+ "end_title": {
+  "t": [
+   39.0,
+   41.5
+  ],
+  "y": 220,
+  "band": true
+ },
+ "end_lines": [
+  {
+   "text": "INSTINCT SERVICE  EP.07",
+   "font": "ui_latin_file",
+   "size": 58,
+   "color": [
+    201,
+    164,
+    90
+   ],
+   "stroke": 3
+  },
+  {
+   "text": "HIS BILL FINDS DINNER IN THE DARK",
+   "font": "ui_latin_file",
+   "size": 84,
+   "color": [
+    246,
+    240,
+    228
+   ],
+   "stroke": 4,
+   "gap": 10
+  },
+  {
+   "text": "鴨嘴獸閉眼潛水",
+   "font": "ui_cjk_file",
+   "size": 64,
+   "color": [
+    255,
+    255,
+    255
+   ],
+   "stroke": 4
+  },
+  {
+   "text": "用嘴喙感應獵物的微弱電場",
+   "font": "ui_cjk_file",
+   "size": 64,
+   "color": [
+    255,
+    255,
+    255
+   ],
+   "stroke": 4
+  }
+ ],
+ "badges": true,
+ "clock": "22:13",
+ "verify": {
+  "keymoments": [
+   0.0,
+   0.5,
+   0.9,
+   1.5,
+   2.7,
+   3.9,
+   6.4,
+   8.7,
+   9.9,
+   13.1,
+   15.0,
+   16.7,
+   18.8,
+   21.6,
+   23.56,
+   24.08,
+   24.2,
+   25.55,
+   27.3,
+   29.3,
+   32.0,
+   34.3,
+   35.8,
+   37.9,
+   40.0,
+   41.3
+  ]
+ }
+}

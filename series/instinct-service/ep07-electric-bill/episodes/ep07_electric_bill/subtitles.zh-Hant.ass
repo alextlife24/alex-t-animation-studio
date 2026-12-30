@@ -1,0 +1,31 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Microsoft JhengHei,62,&H00FFFFFF,&H00FFFFFF,&H00141414,&H96000000,-1,0,0,0,100,100,1,0,1,3.2,1.6,2,90,90,360,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.24,0:00:01.96,Sub,,0,0,0,,{\fad(90,120)}蝦子逃走了。
+Dialogue: 0,0:00:02.04,0:00:03.26,Sub,,0,0,0,,{\fad(90,120)}我知道。
+Dialogue: 0,0:00:03.34,0:00:05.54,Sub,,0,0,0,,{\fad(90,120)}{\c&H5CC8F0&}經理：派崔克。\N睜開眼睛。
+Dialogue: 0,0:00:05.74,0:00:07.92,Sub,,0,0,0,,{\fad(90,120)}在水裡會自己閉上。
+Dialogue: 0,0:00:08.00,0:00:09.13,Sub,,0,0,0,,{\fad(90,120)}那你怎麼——
+Dialogue: 0,0:00:09.21,0:00:12.38,Sub,,0,0,0,,{\fad(90,120)}我的嘴喙能感覺微弱電場。
+Dialogue: 0,0:00:12.46,0:00:14.26,Sub,,0,0,0,,{\fad(90,120)}來自活的獵物。
+Dialogue: 0,0:00:14.34,0:00:15.96,Sub,,0,0,0,,{\fad(90,120)}就算一片漆黑。
+Dialogue: 0,0:00:16.04,0:00:18.08,Sub,,0,0,0,,{\fad(90,120)}像金屬探測器。
+Dialogue: 0,0:00:18.16,0:00:20.71,Sub,,0,0,0,,{\fad(90,120)}{\c&H5CC8F0&}經理：太好了。\N失物招領部。
+Dialogue: 0,0:00:20.91,0:00:23.48,Sub,,0,0,0,,{\fad(90,120)}不是這樣運作的。
+Dialogue: 0,0:00:23.56,0:00:26.58,Sub,,0,0,0,,{\fad(90,120)}找到了。那幫我找湯匙。
+Dialogue: 0,0:00:26.66,0:00:28.63,Sub,,0,0,0,,{\fad(90,120)}它沒有心跳。
+Dialogue: 0,0:00:28.71,0:00:31.11,Sub,,0,0,0,,{\fad(90,120)}{\c&H5CC8F0&}經理：那湯匙不是遺失。
+Dialogue: 0,0:00:31.37,0:00:33.41,Sub,,0,0,0,,{\fad(90,120)}{\c&H5CC8F0&}經理：它退休了。
+Dialogue: 0,0:00:33.62,0:00:35.05,Sub,,0,0,0,,{\fad(90,120)}不像我。
+Dialogue: 0,0:00:35.13,0:00:37.20,Sub,,0,0,0,,{\fad(90,120)}我不是 Wi-Fi。
+Dialogue: 0,0:00:37.28,0:00:39.25,Sub,,0,0,0,,{\fad(90,120)}還是沒加薪。
