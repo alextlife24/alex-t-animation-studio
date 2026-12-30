@@ -1,0 +1,373 @@
+{
+ "episode": 8,
+ "title": {
+  "en": "He Glows Under UV",
+  "zh": "他在紫外線下會發光"
+ },
+ "duration_s": 42.5,
+ "trait": {
+  "subject": "platypus",
+  "facts": [
+   "Anich et al. (2020), Biofluorescence in the platypus (Ornithorhynchus anatinus), Mammalia, DOI 10.1515/mammalia-2020-0027: the fur of three museum specimens is uniformly brown in visible light and green or cyan under UV; first report in a monotreme mammal (abstract read at https://agris.fao.org/search/en/records/65dfb3d30f3e94b9e5db7d83).",
+   "The fur absorbs UV and re-emits visible light (https://www.sciencedaily.com/releases/2020/10/201029105011.htm).",
+   "The purpose is unclear (https://www.nationalgeographic.com/animals/article/glowing-platypus)."
+  ],
+  "rules": [
+   "The joke is the manager's logic (it glows = free lighting / exit sign), not wrong biology.",
+   "Patrick never makes light: he is brown the moment the UV torch is off, and he says so.",
+   "Only the fur fluoresces; bill, paws and claws do not.",
+   "No purpose is claimed for the glow: 'Nobody knows.'",
+   "Patrick still wears the SECURITY badge from EP04.",
+   "Only two speaking characters; the manager is text on the register screen only (no voice, no face)."
+  ]
+ },
+ "beats": [
+  {
+   "id": "B1",
+   "t": [
+    0,
+    4.19
+   ],
+   "name": "Cold open: you are glowing"
+  },
+  {
+   "id": "B2",
+   "t": [
+    4.19,
+    9.13
+   ],
+   "name": "Off and on"
+  },
+  {
+   "id": "B3",
+   "t": [
+    9.13,
+    15.85
+   ],
+   "name": "Biology"
+  },
+  {
+   "id": "B4",
+   "t": [
+    15.85,
+    24.13
+   ],
+   "name": "Promoted to party lighting"
+  },
+  {
+   "id": "B5",
+   "t": [
+    24.13,
+    30.86
+   ],
+   "name": "Moving light"
+  },
+  {
+   "id": "B6",
+   "t": [
+    30.86,
+    36.69
+   ],
+   "name": "Emergency exit sign"
+  },
+  {
+   "id": "B7",
+   "t": [
+    36.69,
+    42.5
+   ],
+   "name": "Lights out"
+  }
+ ],
+ "lines": [
+  {
+   "id": "L01",
+   "beat": "B1",
+   "who": "bear",
+   "at": 0.3,
+   "en": "You are glowing.",
+   "zh": "你在發光。"
+  },
+  {
+   "id": "L02",
+   "beat": "B1",
+   "who": "patrick",
+   "at": 1.77,
+   "en": "Please stop pointing that.",
+   "zh": "拜託不要照我。"
+  },
+  {
+   "id": "L03",
+   "beat": "B2",
+   "who": "patrick",
+   "at": 4.29,
+   "en": "It is called biofluorescence.",
+   "zh": "這叫生物螢光。"
+  },
+  {
+   "id": "L04",
+   "beat": "B2",
+   "who": "patrick",
+   "at": 7.03,
+   "en": "Only under UV light.",
+   "zh": "只有在紫外線下。"
+  },
+  {
+   "id": "L05",
+   "beat": "B3",
+   "who": "patrick",
+   "at": 9.23,
+   "en": "My fur absorbs UV, and gives back blue-green light.",
+   "zh": "我的毛皮吸收紫外線，\\N再放出藍綠色的光。"
+  },
+  {
+   "id": "L06",
+   "beat": "B3",
+   "who": "bear",
+   "at": 13.35,
+   "en": "Why?",
+   "zh": "為什麼？"
+  },
+  {
+   "id": "L07",
+   "beat": "B3",
+   "who": "patrick",
+   "at": 14.23,
+   "en": "Nobody knows.",
+   "zh": "沒人知道。"
+  },
+  {
+   "id": "L08",
+   "beat": "B4",
+   "who": "patrick",
+   "at": 19.23,
+   "en": "I need the UV lamp.",
+   "zh": "我需要那盞紫外線燈。"
+  },
+  {
+   "id": "L09",
+   "beat": "B5",
+   "who": "bear",
+   "at": 24.23,
+   "en": "Very festive.",
+   "zh": "很有派對感。"
+  },
+  {
+   "id": "L10",
+   "beat": "B5",
+   "who": "patrick",
+   "at": 25.87,
+   "en": "I am staff, not decor.",
+   "zh": "我是員工，不是裝飾。"
+  },
+  {
+   "id": "L11",
+   "beat": "B5",
+   "who": "bear",
+   "at": 28.62,
+   "en": "Table four needs more light.",
+   "zh": "四號桌還不夠亮。"
+  },
+  {
+   "id": "L12",
+   "beat": "B6",
+   "who": "patrick",
+   "at": 33.84,
+   "en": "Without UV, I am just brown.",
+   "zh": "沒有紫外線，\\N我只是棕色的。"
+  },
+  {
+   "id": "L13",
+   "beat": "B7",
+   "who": "patrick",
+   "at": 36.79,
+   "en": "Lights out.",
+   "zh": "關燈。"
+  },
+  {
+   "id": "L14",
+   "beat": "B7",
+   "who": "patrick",
+   "at": 38.22,
+   "en": "Still no raise.",
+   "zh": "還是沒加薪。"
+  }
+ ],
+ "manager": [
+  {
+   "id": "M1",
+   "t": [
+    15.95,
+    18.95
+   ],
+   "zh": "經理：太好了。\\N你就是派對燈光。"
+  },
+  {
+   "id": "M2",
+   "t": [
+    21.35,
+    23.95
+   ],
+   "zh": "經理：燈留著。你走動。"
+  },
+  {
+   "id": "M3",
+   "t": [
+    30.96,
+    33.56
+   ],
+   "zh": "經理：明天，緊急出口標誌。"
+  }
+ ],
+ "screens": [
+  {
+   "id": "idle",
+   "kind": "idle",
+   "en": "PRIVATE PARTY\nTABLES 1 – 6",
+   "item": "1 ×  Party lighting",
+   "zh": ""
+  },
+  {
+   "id": "lighting",
+   "kind": "message",
+   "en": "PERFECT. YOU ARE\nTHE PARTY LIGHTING.",
+   "zh": "太好了。你就是派對燈光。"
+  },
+  {
+   "id": "move",
+   "kind": "message",
+   "en": "THE LAMP STAYS.\nYOU MOVE.",
+   "zh": "燈留著。你走動。"
+  },
+  {
+   "id": "exit",
+   "kind": "message",
+   "en": "TOMORROW,\nEMERGENCY EXIT SIGN.",
+   "zh": "明天，緊急出口標誌。"
+  }
+ ],
+ "cards": [],
+ "hook": {
+  "t": [
+   0.0,
+   2.3
+  ],
+  "y": 130,
+  "en": [
+   "HE GLOWS",
+   "UNDER UV."
+  ],
+  "zh": "他在紫外線下會發光"
+ },
+ "overlays": [
+  {
+   "id": "fluor",
+   "kind": "fluor_diagram",
+   "t": [
+    9.43,
+    14.06
+   ],
+   "box": [
+    548,
+    290,
+    500,
+    640
+   ],
+   "title": "鴨嘴獸的毛皮",
+   "uv": "紫外線",
+   "vis": "藍綠色可見光",
+   "fur": "毛皮",
+   "l1": "吸收紫外線，放出藍綠色可見光",
+   "l2": "沒有紫外線，就只是棕色"
+  }
+ ],
+ "end_title": {
+  "t": [
+   39.89,
+   42.5
+  ],
+  "y": 112,
+  "band": true
+ },
+ "end_lines": [
+  {
+   "text": "INSTINCT SERVICE  EP.08",
+   "font": "ui_latin_file",
+   "size": 58,
+   "color": [
+    201,
+    164,
+    90
+   ],
+   "stroke": 3
+  },
+  {
+   "text": "HE GLOWS UNDER UV",
+   "font": "ui_latin_file",
+   "size": 96,
+   "color": [
+    246,
+    240,
+    228
+   ],
+   "stroke": 4,
+   "gap": 10
+  },
+  {
+   "text": "鴨嘴獸毛皮在紫外線下泛藍綠螢光",
+   "font": "ui_cjk_file",
+   "size": 60,
+   "color": [
+    255,
+    255,
+    255
+   ],
+   "stroke": 4
+  },
+  {
+   "text": "原因至今未明",
+   "font": "ui_cjk_file",
+   "size": 60,
+   "color": [
+    255,
+    255,
+    255
+   ],
+   "stroke": 4
+  }
+ ],
+ "badges": true,
+ "clock": "21:36",
+ "verify": {
+  "keymoments": [
+   0.0,
+   0.5,
+   1.0,
+   1.5,
+   2.5,
+   4.49,
+   4.79,
+   5.0,
+   7.35,
+   7.65,
+   7.7,
+   9.9,
+   14.0,
+   14.9,
+   16.6,
+   19.9,
+   22.1,
+   24.9,
+   26.6,
+   29.3,
+   31.7,
+   34.5,
+   37.5,
+   37.88,
+   38.18,
+   38.9,
+   41.1,
+   42.3
+  ]
+ }
+}

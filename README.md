@@ -23,6 +23,7 @@ series/
 | EP.05 | 沒有牙齒，還是升職了｜The Toothless Food Critic | 41 秒，1080×1920、30 fps（Blender） | [ep05-toothless-critic](series/instinct-service/ep05-toothless-critic/) | [Release](https://github.com/alextlife24/alex-t-animation-studio/releases/tag/instinct-service-ep05-v1.0.0) |
 | EP.06 | 他的尾巴是便當盒｜His Tail Is a Lunchbox | 44 秒，1080×1920、30 fps（Blender） | [ep06-tail-lunchbox](series/instinct-service/ep06-tail-lunchbox/) | [Release](https://github.com/alextlife24/alex-t-animation-studio/releases/tag/instinct-service-ep06-v1.0.0) |
 | EP.07 | 他的嘴喙能在黑暗中找到晚餐｜His Bill Finds Dinner in the Dark | 41.5 秒，1080×1920、30 fps（Blender） | [ep07-electric-bill](series/instinct-service/ep07-electric-bill/) | [Release](https://github.com/alextlife24/alex-t-animation-studio/releases/tag/instinct-service-ep07-v1.0.0) |
+| EP.08 | 他在紫外線下會發光｜He Glows Under UV | 42.5 秒，1080×1920、30 fps（Blender） | [ep08-uv-glow](series/instinct-service/ep08-uv-glow/) | [Release](https://github.com/alextlife24/alex-t-animation-studio/releases/tag/instinct-service-ep08-v1.0.0) |
 
 ## 規則
 
